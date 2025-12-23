@@ -1,0 +1,3048 @@
+{
+  "linfox_DCBD-192_168_253_10": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          927,
+          380
+        ],
+        [
+          667,
+          608
+        ],
+        [
+          175,
+          1017
+        ],
+        [
+          1227,
+          1044
+        ],
+        [
+          1070,
+          391
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_11": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          482,
+          269
+        ],
+        [
+          220,
+          636
+        ],
+        [
+          1321,
+          565
+        ],
+        [
+          1041,
+          264
+        ]
+      ],
+      [
+        [
+          530,
+          816
+        ],
+        [
+          519,
+          1029
+        ],
+        [
+          1797,
+          991
+        ],
+        [
+          1644,
+          668
+        ]
+      ],
+      [
+        [
+          14,
+          810
+        ],
+        [
+          16,
+          1022
+        ],
+        [
+          237,
+          1019
+        ],
+        [
+          306,
+          790
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_12": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          968,
+          466
+        ],
+        [
+          896,
+          964
+        ],
+        [
+          1243,
+          982
+        ],
+        [
+          1159,
+          475
+        ]
+      ],
+      [
+        [
+          997,
+          296
+        ],
+        [
+          981,
+          413
+        ],
+        [
+          1135,
+          422
+        ],
+        [
+          1106,
+          308
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_136": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          814,
+          543
+        ],
+        [
+          890,
+          86
+        ],
+        [
+          932,
+          85
+        ],
+        [
+          1034,
+          534
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15
+  },
+  "linfox_DCBD-192_168_253_137": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          771,
+          905
+        ],
+        [
+          924,
+          318
+        ],
+        [
+          998,
+          315
+        ],
+        [
+          1196,
+          904
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15
+  },
+  "linfox_DCBD-192_168_253_138": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          766,
+          875
+        ],
+        [
+          925,
+          194
+        ],
+        [
+          981,
+          191
+        ],
+        [
+          1044,
+          851
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15
+  },
+  "linfox_DCBD-192_168_253_15": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          1047,
+          212
+        ],
+        [
+          560,
+          560
+        ],
+        [
+          149,
+          504
+        ],
+        [
+          28,
+          1034
+        ],
+        [
+          772,
+          1056
+        ],
+        [
+          1243,
+          232
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_160": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          726,
+          725
+        ],
+        [
+          903,
+          243
+        ],
+        [
+          972,
+          239
+        ],
+        [
+          1103,
+          718
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15
+  },
+  "linfox_DCBD-192_168_253_2": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          907,
+          570
+        ],
+        [
+          848,
+          1042
+        ],
+        [
+          1185,
+          1035
+        ],
+        [
+          1151,
+          570
+        ]
+      ],
+      [
+        [
+          956,
+          240
+        ],
+        [
+          913,
+          450
+        ],
+        [
+          1116,
+          457
+        ],
+        [
+          1081,
+          247
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_21": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          682,
+          267
+        ],
+        [
+          459,
+          585
+        ],
+        [
+          234,
+          1007
+        ],
+        [
+          1119,
+          1040
+        ],
+        [
+          856,
+          262
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_22": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          929,
+          488
+        ],
+        [
+          710,
+          1023
+        ],
+        [
+          1062,
+          1027
+        ],
+        [
+          1141,
+          514
+        ]
+      ],
+      [
+        [
+          1034,
+          256
+        ],
+        [
+          968,
+          427
+        ],
+        [
+          1127,
+          424
+        ],
+        [
+          1137,
+          271
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_25": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          830,
+          202
+        ],
+        [
+          294,
+          965
+        ],
+        [
+          1087,
+          994
+        ],
+        [
+          969,
+          198
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_30": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          977,
+          165
+        ],
+        [
+          855,
+          426
+        ],
+        [
+          598,
+          1023
+        ],
+        [
+          1135,
+          1032
+        ],
+        [
+          1049,
+          175
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_33": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          1193,
+          214
+        ],
+        [
+          1062,
+          1009
+        ],
+        [
+          1385,
+          1020
+        ],
+        [
+          1307,
+          211
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_35": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          1042,
+          439
+        ],
+        [
+          761,
+          1009
+        ],
+        [
+          1117,
+          1013
+        ],
+        [
+          1234,
+          462
+        ]
+      ],
+      [
+        [
+          1148,
+          197
+        ],
+        [
+          1070,
+          367
+        ],
+        [
+          1228,
+          378
+        ],
+        [
+          1251,
+          199
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_48": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          208,
+          464
+        ],
+        [
+          99,
+          527
+        ],
+        [
+          572,
+          1066
+        ],
+        [
+          1628,
+          1042
+        ],
+        [
+          889,
+          781
+        ],
+        [
+          410,
+          575
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_49": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          187,
+          355
+        ],
+        [
+          207,
+          429
+        ],
+        [
+          843,
+          182
+        ],
+        [
+          732,
+          152
+        ]
+      ],
+      [
+        [
+          754,
+          110
+        ],
+        [
+          857,
+          74
+        ],
+        [
+          1866,
+          400
+        ],
+        [
+          1835,
+          498
+        ],
+        [
+          1434,
+          319
+        ],
+        [
+          988,
+          164
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_52": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          1023,
+          295
+        ],
+        [
+          955,
+          688
+        ],
+        [
+          1216,
+          699
+        ],
+        [
+          1163,
+          308
+        ]
+      ],
+      [
+        [
+          1052,
+          143
+        ],
+        [
+          1033,
+          241
+        ],
+        [
+          1146,
+          246
+        ],
+        [
+          1138,
+          149
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_53": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          818,
+          114
+        ],
+        [
+          508,
+          451
+        ],
+        [
+          1008,
+          456
+        ],
+        [
+          968,
+          109
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_54": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          1438,
+          240
+        ],
+        [
+          950,
+          1037
+        ],
+        [
+          1283,
+          1066
+        ],
+        [
+          1513,
+          223
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333,
+    "image_height": 1080,
+    "image_width": 1920
+  },
+  "linfox_DCBD-192_168_253_56": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          370,
+          187
+        ],
+        [
+          277,
+          456
+        ],
+        [
+          221,
+          1017
+        ],
+        [
+          950,
+          1015
+        ],
+        [
+          790,
+          644
+        ],
+        [
+          1415,
+          497
+        ],
+        [
+          1354,
+          397
+        ],
+        [
+          729,
+          502
+        ],
+        [
+          538,
+          172
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_61": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          9,
+          601
+        ],
+        [
+          14,
+          1038
+        ],
+        [
+          1850,
+          1063
+        ],
+        [
+          1871,
+          691
+        ],
+        [
+          885,
+          687
+        ]
+      ],
+      [
+        [
+          1002,
+          228
+        ],
+        [
+          914,
+          553
+        ],
+        [
+          1218,
+          558
+        ],
+        [
+          1129,
+          231
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_63": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          111,
+          628
+        ],
+        [
+          63,
+          1027
+        ],
+        [
+          1243,
+          1035
+        ],
+        [
+          1809,
+          278
+        ],
+        [
+          1587,
+          186
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_65": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          721,
+          236
+        ],
+        [
+          375,
+          1009
+        ],
+        [
+          1340,
+          989
+        ],
+        [
+          1107,
+          240
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_66": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          1113,
+          820
+        ],
+        [
+          1029,
+          1051
+        ],
+        [
+          1429,
+          1063
+        ],
+        [
+          1440,
+          892
+        ]
+      ],
+      [
+        [
+          1317,
+          304
+        ],
+        [
+          1191,
+          686
+        ],
+        [
+          1451,
+          722
+        ],
+        [
+          1459,
+          330
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_72": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          757,
+          170
+        ],
+        [
+          410,
+          1014
+        ],
+        [
+          1122,
+          1016
+        ],
+        [
+          940,
+          156
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_75": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          120,
+          374
+        ],
+        [
+          442,
+          1033
+        ],
+        [
+          1689,
+          1021
+        ],
+        [
+          907,
+          599
+        ],
+        [
+          375,
+          312
+        ]
+      ],
+      [
+        [
+          1149,
+          555
+        ],
+        [
+          1571,
+          257
+        ],
+        [
+          1664,
+          281
+        ],
+        [
+          1513,
+          677
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_78": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          888,
+          147
+        ],
+        [
+          714,
+          528
+        ],
+        [
+          1051,
+          514
+        ],
+        [
+          953,
+          141
+        ]
+      ],
+      [
+        [
+          39,
+          657
+        ],
+        [
+          37,
+          1030
+        ],
+        [
+          672,
+          1030
+        ],
+        [
+          728,
+          681
+        ]
+      ],
+      [
+        [
+          1118,
+          675
+        ],
+        [
+          1133,
+          1045
+        ],
+        [
+          1872,
+          1017
+        ],
+        [
+          1882,
+          656
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_79": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          152,
+          359
+        ],
+        [
+          141,
+          451
+        ],
+        [
+          1196,
+          209
+        ],
+        [
+          883,
+          105
+        ],
+        [
+          162,
+          233
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_80": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          23,
+          897
+        ],
+        [
+          19,
+          1035
+        ],
+        [
+          1120,
+          1066
+        ],
+        [
+          1382,
+          225
+        ],
+        [
+          1069,
+          160
+        ],
+        [
+          631,
+          419
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_9": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          838,
+          279
+        ],
+        [
+          516,
+          993
+        ],
+        [
+          1380,
+          1014
+        ],
+        [
+          1030,
+          281
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_103": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          515,
+          458
+        ],
+        [
+          392,
+          673
+        ],
+        [
+          999,
+          681
+        ],
+        [
+          995,
+          437
+        ]
+      ],
+      [
+        [
+          714,
+          230
+        ],
+        [
+          629,
+          364
+        ],
+        [
+          989,
+          365
+        ],
+        [
+          976,
+          219
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_11": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          723,
+          87
+        ],
+        [
+          23,
+          337
+        ],
+        [
+          27,
+          1022
+        ],
+        [
+          752,
+          1022
+        ],
+        [
+          1165,
+          132
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_118": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          19,
+          312
+        ],
+        [
+          720,
+          1043
+        ],
+        [
+          1503,
+          904
+        ],
+        [
+          296,
+          245
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_17": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          1113,
+          652
+        ],
+        [
+          840,
+          1053
+        ],
+        [
+          1719,
+          1057
+        ],
+        [
+          1691,
+          692
+        ]
+      ],
+      [
+        [
+          840,
+          630
+        ],
+        [
+          96,
+          528
+        ],
+        [
+          25,
+          1030
+        ],
+        [
+          369,
+          1055
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_18": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          402,
+          445
+        ],
+        [
+          8,
+          631
+        ],
+        [
+          6,
+          777
+        ],
+        [
+          314,
+          897
+        ],
+        [
+          531,
+          1076
+        ],
+        [
+          1877,
+          1074
+        ],
+        [
+          1877,
+          691
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_23": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          793,
+          348
+        ],
+        [
+          514,
+          1004
+        ],
+        [
+          1778,
+          992
+        ],
+        [
+          1246,
+          340
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_24": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          245,
+          319
+        ],
+        [
+          527,
+          824
+        ],
+        [
+          1012,
+          618
+        ],
+        [
+          488,
+          263
+        ]
+      ],
+      [
+        [
+          185,
+          178
+        ],
+        [
+          214,
+          268
+        ],
+        [
+          410,
+          225
+        ],
+        [
+          309,
+          142
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_25": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          182,
+          231
+        ],
+        [
+          414,
+          840
+        ],
+        [
+          836,
+          748
+        ],
+        [
+          389,
+          220
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_250": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          490,
+          257
+        ],
+        [
+          47,
+          500
+        ],
+        [
+          361,
+          605
+        ],
+        [
+          924,
+          269
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_26": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          388,
+          644
+        ],
+        [
+          644,
+          1051
+        ],
+        [
+          1222,
+          1028
+        ],
+        [
+          749,
+          586
+        ]
+      ],
+      [
+        [
+          262,
+          354
+        ],
+        [
+          340,
+          532
+        ],
+        [
+          589,
+          490
+        ],
+        [
+          455,
+          312
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_28": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          67,
+          477
+        ],
+        [
+          7,
+          563
+        ],
+        [
+          14,
+          1072
+        ],
+        [
+          262,
+          1068
+        ],
+        [
+          281,
+          611
+        ],
+        [
+          329,
+          440
+        ]
+      ],
+      [
+        [
+          615,
+          490
+        ],
+        [
+          682,
+          941
+        ],
+        [
+          1909,
+          583
+        ],
+        [
+          1610,
+          380
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_31": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          371,
+          882
+        ],
+        [
+          1356,
+          299
+        ],
+        [
+          1761,
+          385
+        ],
+        [
+          1536,
+          1059
+        ],
+        [
+          636,
+          1060
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_33": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          236,
+          934
+        ],
+        [
+          820,
+          477
+        ],
+        [
+          1353,
+          514
+        ],
+        [
+          1218,
+          1054
+        ]
+      ],
+      [
+        [
+          928,
+          399
+        ],
+        [
+          1078,
+          278
+        ],
+        [
+          1382,
+          286
+        ],
+        [
+          1360,
+          435
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_34": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          395,
+          995
+        ],
+        [
+          1062,
+          579
+        ],
+        [
+          1696,
+          695
+        ],
+        [
+          1497,
+          1062
+        ]
+      ],
+      [
+        [
+          1448,
+          323
+        ],
+        [
+          1214,
+          497
+        ],
+        [
+          1644,
+          564
+        ],
+        [
+          1728,
+          355
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_36": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          798,
+          169
+        ],
+        [
+          346,
+          863
+        ],
+        [
+          1423,
+          839
+        ],
+        [
+          1172,
+          169
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_41": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          894,
+          177
+        ],
+        [
+          423,
+          1022
+        ],
+        [
+          1250,
+          1037
+        ],
+        [
+          1101,
+          180
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_42": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          549,
+          344
+        ],
+        [
+          654,
+          1003
+        ],
+        [
+          1841,
+          814
+        ],
+        [
+          1265,
+          240
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_43": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          11,
+          285
+        ],
+        [
+          313,
+          1036
+        ],
+        [
+          1831,
+          998
+        ],
+        [
+          930,
+          481
+        ],
+        [
+          425,
+          240
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_47": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          1779,
+          456
+        ],
+        [
+          619,
+          398
+        ],
+        [
+          18,
+          575
+        ],
+        [
+          11,
+          1059
+        ],
+        [
+          1642,
+          1059
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_49": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          1817,
+          340
+        ],
+        [
+          981,
+          284
+        ],
+        [
+          2,
+          656
+        ],
+        [
+          3,
+          1073
+        ],
+        [
+          1561,
+          1068
+        ],
+        [
+          632,
+          879
+        ],
+        [
+          847,
+          726
+        ],
+        [
+          1572,
+          813
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_51": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          634,
+          337
+        ],
+        [
+          655,
+          571
+        ],
+        [
+          841,
+          716
+        ],
+        [
+          1269,
+          568
+        ]
+      ],
+      [
+        [
+          1441,
+          672
+        ],
+        [
+          473,
+          1028
+        ],
+        [
+          1735,
+          1033
+        ],
+        [
+          1892,
+          813
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_72": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          234,
+          215
+        ],
+        [
+          249,
+          1018
+        ],
+        [
+          1353,
+          1036
+        ],
+        [
+          454,
+          222
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBN-192_168_10_81": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          392,
+          507
+        ],
+        [
+          736,
+          1051
+        ],
+        [
+          1512,
+          979
+        ],
+        [
+          775,
+          422
+        ]
+      ],
+      [
+        [
+          249,
+          228
+        ],
+        [
+          375,
+          416
+        ],
+        [
+          633,
+          346
+        ],
+        [
+          463,
+          185
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 2,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_126": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          123,
+          741
+        ],
+        [
+          1025,
+          752
+        ],
+        [
+          1815,
+          656
+        ],
+        [
+          1901,
+          1055
+        ],
+        [
+          31,
+          1064
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  },
+  "linfox_DCBD-192_168_253_130": {
+    "max_miss": 40,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "confidence_threshold": 0.7,
+    "target_class": [
+      "person",
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck",
+      "product_package"
+    ],
+    "no_walking_zones": [
+      [
+        [
+          8,
+          722
+        ],
+        [
+          966,
+          856
+        ],
+        [
+          1884,
+          778
+        ],
+        [
+          1882,
+          1057
+        ],
+        [
+          19,
+          1062
+        ]
+      ]
+    ],
+    "mhe_intersect_area_threshold": 0.3,
+    "product_intersect_area_threshold": 0.3,
+    "person_moved_distance_threshold": 3,
+    "number_frame_intersect_mhe_threshold": 5,
+    "number_frame_intersect_product_threshold": 5,
+    "speed_threshold": 15,
+    "confidence_score_alpha": 0.333,
+    "confidence_score_beta": 0.333,
+    "confidence_score_gamma": 0.333
+  }
+}

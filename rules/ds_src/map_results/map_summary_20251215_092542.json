@@ -1,0 +1,604 @@
+{
+  "timestamp": "20251215_092542",
+  "num_videos": 5,
+  "num_successful": 5,
+  "num_failed": 0,
+  "overall_map50": 0.43271798797644107,
+  "avg_class_results": [
+    {
+      "class_id": 0,
+      "class_name": "container",
+      "avg_ap": 0.0014405900833161355,
+      "total_gt": 383,
+      "total_pred": 70,
+      "num_videos": 1
+    },
+    {
+      "class_id": 1,
+      "class_name": "forklift",
+      "avg_ap": 0.7783761805499307,
+      "total_gt": 759,
+      "total_pred": 805,
+      "num_videos": 3
+    },
+    {
+      "class_id": 2,
+      "class_name": "hand_pallet_jack",
+      "avg_ap": 0.4473683436190571,
+      "total_gt": 38,
+      "total_pred": 18,
+      "num_videos": 1
+    },
+    {
+      "class_id": 3,
+      "class_name": "electric_pallet_jack",
+      "avg_ap": 0.7006837572993795,
+      "total_gt": 1180,
+      "total_pred": 1156,
+      "num_videos": 4
+    },
+    {
+      "class_id": 4,
+      "class_name": "reach_truck",
+      "avg_ap": 0.9372102867373027,
+      "total_gt": 224,
+      "total_pred": 310,
+      "num_videos": 4
+    },
+    {
+      "class_id": 5,
+      "class_name": "product_package",
+      "avg_ap": 0.7095782953677345,
+      "total_gt": 102084,
+      "total_pred": 149605,
+      "num_videos": 5
+    },
+    {
+      "class_id": 6,
+      "class_name": "pallet",
+      "avg_ap": 0.6778890195867832,
+      "total_gt": 132206,
+      "total_pred": 123652,
+      "num_videos": 5
+    },
+    {
+      "class_id": 7,
+      "class_name": "Head",
+      "avg_ap": 0.17359528857506748,
+      "total_gt": 3026,
+      "total_pred": 1925,
+      "num_videos": 5
+    },
+    {
+      "class_id": 8,
+      "class_name": "Body",
+      "avg_ap": 0.16360884192413366,
+      "total_gt": 3061,
+      "total_pred": 402,
+      "num_videos": 5
+    },
+    {
+      "class_id": 9,
+      "class_name": "Legs",
+      "avg_ap": 0.14377980511800179,
+      "total_gt": 2243,
+      "total_pred": 320,
+      "num_videos": 5
+    },
+    {
+      "class_id": 10,
+      "class_name": "MHE_Lifter",
+      "avg_ap": 0.1449744031802039,
+      "total_gt": 721,
+      "total_pred": 153,
+      "num_videos": 5
+    },
+    {
+      "class_id": 11,
+      "class_name": "MHE_Body",
+      "avg_ap": 0.4431199206535642,
+      "total_gt": 2201,
+      "total_pred": 885,
+      "num_videos": 5
+    },
+    {
+      "class_id": 13,
+      "class_name": "truck",
+      "avg_ap": 0.40050038880277683,
+      "total_gt": 1504,
+      "total_pred": 1549,
+      "num_videos": 1
+    },
+    {
+      "class_id": 14,
+      "class_name": "person",
+      "avg_ap": 0.681975234153968,
+      "total_gt": 3061,
+      "total_pred": 2448,
+      "num_videos": 5
+    },
+    {
+      "class_id": 15,
+      "class_name": "Beacon_light",
+      "avg_ap": 0.0,
+      "total_gt": 742,
+      "total_pred": 0,
+      "num_videos": 5
+    }
+  ],
+  "video_results": [
+    {
+      "map50": 0.4586284712887383,
+      "class_results": [
+        {
+          "class_id": 1,
+          "class_name": "forklift",
+          "ap": 0.4997699549468349,
+          "num_gt": 53,
+          "num_pred": 77
+        },
+        {
+          "class_id": 3,
+          "class_name": "electric_pallet_jack",
+          "ap": 0.7256851831189891,
+          "num_gt": 238,
+          "num_pred": 284
+        },
+        {
+          "class_id": 4,
+          "class_name": "reach_truck",
+          "ap": 0.8092140480841489,
+          "num_gt": 60,
+          "num_pred": 78
+        },
+        {
+          "class_id": 5,
+          "class_name": "product_package",
+          "ap": 0.641303100153044,
+          "num_gt": 19430,
+          "num_pred": 37353
+        },
+        {
+          "class_id": 6,
+          "class_name": "pallet",
+          "ap": 0.6219053003800239,
+          "num_gt": 27802,
+          "num_pred": 29881
+        },
+        {
+          "class_id": 7,
+          "class_name": "Head",
+          "ap": 0.2087430187272575,
+          "num_gt": 367,
+          "num_pred": 130
+        },
+        {
+          "class_id": 8,
+          "class_name": "Body",
+          "ap": 0.2455122843204378,
+          "num_gt": 367,
+          "num_pred": 135
+        },
+        {
+          "class_id": 9,
+          "class_name": "Legs",
+          "ap": 0.2010462547166967,
+          "num_gt": 279,
+          "num_pred": 92
+        },
+        {
+          "class_id": 10,
+          "class_name": "MHE_Lifter",
+          "ap": 0.41490206063624696,
+          "num_gt": 168,
+          "num_pred": 125
+        },
+        {
+          "class_id": 11,
+          "class_name": "MHE_Body",
+          "ap": 0.49451094905550325,
+          "num_gt": 351,
+          "num_pred": 286
+        },
+        {
+          "class_id": 14,
+          "class_name": "person",
+          "ap": 0.6409495013256762,
+          "num_gt": 367,
+          "num_pred": 414
+        },
+        {
+          "class_id": 15,
+          "class_name": "Beacon_light",
+          "ap": 0,
+          "num_gt": 53,
+          "num_pred": 0
+        }
+      ],
+      "num_classes": 12,
+      "total_gt": 49535,
+      "total_pred": 68855,
+      "video_name": "linfox_DCBD-192_168_253_30",
+      "json_file": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBD-192_168_253_30/1765170093_compressed.json",
+      "label_folder": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBD-192_168_253_30/labels/",
+      "status": "success"
+    },
+    {
+      "map50": 0.4823522323205855,
+      "class_results": [
+        {
+          "class_id": 3,
+          "class_name": "electric_pallet_jack",
+          "ap": 0.9710275679159727,
+          "num_gt": 233,
+          "num_pred": 294
+        },
+        {
+          "class_id": 4,
+          "class_name": "reach_truck",
+          "ap": 0.9870129231881452,
+          "num_gt": 77,
+          "num_pred": 77
+        },
+        {
+          "class_id": 5,
+          "class_name": "product_package",
+          "ap": 0.5589851590390695,
+          "num_gt": 13950,
+          "num_pred": 30032
+        },
+        {
+          "class_id": 6,
+          "class_name": "pallet",
+          "ap": 0.8129276725855041,
+          "num_gt": 35566,
+          "num_pred": 34776
+        },
+        {
+          "class_id": 7,
+          "class_name": "Head",
+          "ap": 0.24660518860123398,
+          "num_gt": 300,
+          "num_pred": 1555
+        },
+        {
+          "class_id": 8,
+          "class_name": "Body",
+          "ap": 0.1699999876398556,
+          "num_gt": 300,
+          "num_pred": 52
+        },
+        {
+          "class_id": 9,
+          "class_name": "Legs",
+          "ap": 0.09014484902922246,
+          "num_gt": 235,
+          "num_pred": 52
+        },
+        {
+          "class_id": 10,
+          "class_name": "MHE_Lifter",
+          "ap": 0,
+          "num_gt": 39,
+          "num_pred": 1
+        },
+        {
+          "class_id": 11,
+          "class_name": "MHE_Body",
+          "ap": 0.6368874103631998,
+          "num_gt": 310,
+          "num_pred": 246
+        },
+        {
+          "class_id": 14,
+          "class_name": "person",
+          "ap": 0.8322837971642374,
+          "num_gt": 300,
+          "num_pred": 311
+        },
+        {
+          "class_id": 15,
+          "class_name": "Beacon_light",
+          "ap": 0,
+          "num_gt": 119,
+          "num_pred": 0
+        }
+      ],
+      "num_classes": 11,
+      "total_gt": 51429,
+      "total_pred": 67396,
+      "video_name": "linfox_DCBN-192_168_10_80",
+      "json_file": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBN-192_168_10_80/1765248181_check.json",
+      "label_folder": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBN-192_168_10_80/labels/",
+      "status": "success"
+    },
+    {
+      "map50": 0.3803496889605029,
+      "class_results": [
+        {
+          "class_id": 1,
+          "class_name": "forklift",
+          "ap": 0.8438227060878186,
+          "num_gt": 337,
+          "num_pred": 343
+        },
+        {
+          "class_id": 3,
+          "class_name": "electric_pallet_jack",
+          "ap": 0.7822538954191143,
+          "num_gt": 518,
+          "num_pred": 431
+        },
+        {
+          "class_id": 4,
+          "class_name": "reach_truck",
+          "ap": 0.9722221070338699,
+          "num_gt": 36,
+          "num_pred": 104
+        },
+        {
+          "class_id": 5,
+          "class_name": "product_package",
+          "ap": 0.8033868647582711,
+          "num_gt": 44580,
+          "num_pred": 55933
+        },
+        {
+          "class_id": 6,
+          "class_name": "pallet",
+          "ap": 0.5823967092047557,
+          "num_gt": 41592,
+          "num_pred": 28353
+        },
+        {
+          "class_id": 7,
+          "class_name": "Head",
+          "ap": 0.005471954969603508,
+          "num_gt": 1462,
+          "num_pred": 9
+        },
+        {
+          "class_id": 8,
+          "class_name": "Body",
+          "ap": 0,
+          "num_gt": 1479,
+          "num_pred": 1
+        },
+        {
+          "class_id": 9,
+          "class_name": "Legs",
+          "ap": 0,
+          "num_gt": 1098,
+          "num_pred": 0
+        },
+        {
+          "class_id": 10,
+          "class_name": "MHE_Lifter",
+          "ap": 0,
+          "num_gt": 364,
+          "num_pred": 0
+        },
+        {
+          "class_id": 11,
+          "class_name": "MHE_Body",
+          "ap": 0.021324351718222882,
+          "num_gt": 891,
+          "num_pred": 20
+        },
+        {
+          "class_id": 14,
+          "class_name": "person",
+          "ap": 0.5533176783343794,
+          "num_gt": 1479,
+          "num_pred": 884
+        },
+        {
+          "class_id": 15,
+          "class_name": "Beacon_light",
+          "ap": 0,
+          "num_gt": 351,
+          "num_pred": 0
+        }
+      ],
+      "num_classes": 12,
+      "total_gt": 94187,
+      "total_pred": 86078,
+      "video_name": "linfox_DCBD-192_168_253_56",
+      "json_file": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBD-192_168_253_56/1765170181_compressed_check.json",
+      "label_folder": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBD-192_168_253_56/labels/",
+      "status": "success"
+    },
+    {
+      "map50": 0.44718425523965183,
+      "class_results": [
+        {
+          "class_id": 3,
+          "class_name": "electric_pallet_jack",
+          "ap": 0.32376838274344194,
+          "num_gt": 191,
+          "num_pred": 147
+        },
+        {
+          "class_id": 4,
+          "class_name": "reach_truck",
+          "ap": 0.9803920686430468,
+          "num_gt": 51,
+          "num_pred": 51
+        },
+        {
+          "class_id": 5,
+          "class_name": "product_package",
+          "ap": 0.6919170199616161,
+          "num_gt": 23071,
+          "num_pred": 24777
+        },
+        {
+          "class_id": 6,
+          "class_name": "pallet",
+          "ap": 0.9417213157458274,
+          "num_gt": 23857,
+          "num_pred": 28036
+        },
+        {
+          "class_id": 7,
+          "class_name": "Head",
+          "ap": 0.17797595585952017,
+          "num_gt": 339,
+          "num_pred": 86
+        },
+        {
+          "class_id": 8,
+          "class_name": "Body",
+          "ap": 0.13864305723469142,
+          "num_gt": 339,
+          "num_pred": 61
+        },
+        {
+          "class_id": 9,
+          "class_name": "Legs",
+          "ap": 0.13698628231270965,
+          "num_gt": 146,
+          "num_pred": 34
+        },
+        {
+          "class_id": 10,
+          "class_name": "MHE_Lifter",
+          "ap": 0.20652170864933944,
+          "num_gt": 92,
+          "num_pred": 20
+        },
+        {
+          "class_id": 11,
+          "class_name": "MHE_Body",
+          "ap": 0.6157024578228002,
+          "num_gt": 242,
+          "num_pred": 150
+        },
+        {
+          "class_id": 14,
+          "class_name": "person",
+          "ap": 0.7053985586631765,
+          "num_gt": 339,
+          "num_pred": 313
+        },
+        {
+          "class_id": 15,
+          "class_name": "Beacon_light",
+          "ap": 0,
+          "num_gt": 124,
+          "num_pred": 0
+        }
+      ],
+      "num_classes": 11,
+      "total_gt": 48791,
+      "total_pred": 53675,
+      "video_name": "linfox_DCBN-192_168_10_70",
+      "json_file": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBN-192_168_10_70/1765248266_check.json",
+      "label_folder": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBN-192_168_10_70/labels/",
+      "status": "success"
+    },
+    {
+      "map50": 0.3950752920727269,
+      "class_results": [
+        {
+          "class_id": 0,
+          "class_name": "container",
+          "ap": 0.0014405900833161355,
+          "num_gt": 383,
+          "num_pred": 70
+        },
+        {
+          "class_id": 1,
+          "class_name": "forklift",
+          "ap": 0.9915358806151385,
+          "num_gt": 369,
+          "num_pred": 385
+        },
+        {
+          "class_id": 2,
+          "class_name": "hand_pallet_jack",
+          "ap": 0.4473683436190571,
+          "num_gt": 38,
+          "num_pred": 18
+        },
+        {
+          "class_id": 5,
+          "class_name": "product_package",
+          "ap": 0.8522993329266723,
+          "num_gt": 1053,
+          "num_pred": 1510
+        },
+        {
+          "class_id": 6,
+          "class_name": "pallet",
+          "ap": 0.43049410001780475,
+          "num_gt": 3389,
+          "num_pred": 2606
+        },
+        {
+          "class_id": 7,
+          "class_name": "Head",
+          "ap": 0.2291803247177222,
+          "num_gt": 558,
+          "num_pred": 145
+        },
+        {
+          "class_id": 8,
+          "class_name": "Body",
+          "ap": 0.26388888042568365,
+          "num_gt": 576,
+          "num_pred": 153
+        },
+        {
+          "class_id": 9,
+          "class_name": "Legs",
+          "ap": 0.2907216395313802,
+          "num_gt": 485,
+          "num_pred": 142
+        },
+        {
+          "class_id": 10,
+          "class_name": "MHE_Lifter",
+          "ap": 0.10344824661543316,
+          "num_gt": 58,
+          "num_pred": 7
+        },
+        {
+          "class_id": 11,
+          "class_name": "MHE_Body",
+          "ap": 0.44717443430809484,
+          "num_gt": 407,
+          "num_pred": 183
+        },
+        {
+          "class_id": 13,
+          "class_name": "truck",
+          "ap": 0.40050038880277683,
+          "num_gt": 1504,
+          "num_pred": 1549
+        },
+        {
+          "class_id": 14,
+          "class_name": "person",
+          "ap": 0.6779266352823705,
+          "num_gt": 576,
+          "num_pred": 526
+        },
+        {
+          "class_id": 15,
+          "class_name": "Beacon_light",
+          "ap": 0,
+          "num_gt": 95,
+          "num_pred": 0
+        }
+      ],
+      "num_classes": 13,
+      "total_gt": 9491,
+      "total_pred": 7294,
+      "video_name": "linfox_DCBD-192_168_253_52",
+      "json_file": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBD-192_168_253_52/1765170279_compressed_test_full.json",
+      "label_folder": "/hdd1/thinhnv/DS_test_mAP/linfox_DCBD-192_168_253_52/labels/",
+      "status": "success"
+    }
+  ]
+}

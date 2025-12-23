@@ -1,0 +1,12 @@
+# Generall
+PROJECT_NAME: "Test_Fullflow_v2.5.3.0_1"
+OUTPUT_DIR: ./experiments/
+REPO_PATH: /ssd1/thinhnv/Automation_test_tool_v1/deepstream/eme-ai
+VIDEO_DIR: /hdd1/thinhnv/evidence_raw_video_cut_h265/
+RULES_CONFIG_DIR: ./configs/configs_all
+EVENT_LABEL_FILE: ./LFVN_Event_T10_Event_processed.xlsx
+RULE_NAME: HM05
+MAX_WORKERS: 24
+
+ENABLE_VISUALIZATION: True
+CAMERA_CODE: linfox_DCBD-192_168_253_9         # default = all

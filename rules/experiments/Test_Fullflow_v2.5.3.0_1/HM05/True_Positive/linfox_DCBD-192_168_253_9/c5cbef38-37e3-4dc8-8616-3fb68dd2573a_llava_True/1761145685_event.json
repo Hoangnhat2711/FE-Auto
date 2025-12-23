@@ -1,0 +1,622 @@
+[
+    {
+        "confidence": 0.93701171875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            506,
+            689,
+            690,
+            1046
+        ],
+        "detect_time": 132,
+        "frame_id": 132,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.921875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            551,
+            664,
+            748,
+            1042
+        ],
+        "detect_time": 138,
+        "frame_id": 138,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.89453125,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            551,
+            664,
+            748,
+            1042
+        ],
+        "detect_time": 144,
+        "frame_id": 144,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.916015625,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            551,
+            664,
+            748,
+            1042
+        ],
+        "detect_time": 150,
+        "frame_id": 150,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.9140625,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            671,
+            595,
+            807,
+            921
+        ],
+        "detect_time": 156,
+        "frame_id": 156,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.90771484375,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            720,
+            579,
+            909,
+            915
+        ],
+        "detect_time": 162,
+        "frame_id": 162,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.921875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            720,
+            579,
+            909,
+            915
+        ],
+        "detect_time": 168,
+        "frame_id": 168,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.88671875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            720,
+            579,
+            909,
+            915
+        ],
+        "detect_time": 174,
+        "frame_id": 174,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.87841796875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            810,
+            528,
+            924,
+            839
+        ],
+        "detect_time": 180,
+        "frame_id": 180,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.8935546875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            810,
+            528,
+            924,
+            839
+        ],
+        "detect_time": 186,
+        "frame_id": 186,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.9375,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            855,
+            501,
+            1025,
+            796
+        ],
+        "detect_time": 192,
+        "frame_id": 192,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.9091796875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            855,
+            501,
+            1025,
+            796
+        ],
+        "detect_time": 198,
+        "frame_id": 198,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.87158203125,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            855,
+            501,
+            1025,
+            796
+        ],
+        "detect_time": 204,
+        "frame_id": 204,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.9052734375,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            855,
+            501,
+            1025,
+            796
+        ],
+        "detect_time": 210,
+        "frame_id": 210,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.9091796875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            958,
+            447,
+            1065,
+            699
+        ],
+        "detect_time": 216,
+        "frame_id": 216,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.9111328125,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            958,
+            447,
+            1065,
+            699
+        ],
+        "detect_time": 222,
+        "frame_id": 222,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.90771484375,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            958,
+            447,
+            1065,
+            699
+        ],
+        "detect_time": 228,
+        "frame_id": 228,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.90625,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            958,
+            447,
+            1065,
+            699
+        ],
+        "detect_time": 234,
+        "frame_id": 234,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.8974609375,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1008,
+            408,
+            1087,
+            623
+        ],
+        "detect_time": 240,
+        "frame_id": 240,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.9013671875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1008,
+            408,
+            1087,
+            623
+        ],
+        "detect_time": 246,
+        "frame_id": 246,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.90869140625,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1030,
+            391,
+            1121,
+            612
+        ],
+        "detect_time": 252,
+        "frame_id": 252,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.86279296875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1030,
+            391,
+            1121,
+            612
+        ],
+        "detect_time": 258,
+        "frame_id": 258,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.8427734375,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1030,
+            391,
+            1121,
+            612
+        ],
+        "detect_time": 264,
+        "frame_id": 264,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.8447265625,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1030,
+            391,
+            1121,
+            612
+        ],
+        "detect_time": 270,
+        "frame_id": 270,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.8447265625,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1030,
+            391,
+            1121,
+            612
+        ],
+        "detect_time": 276,
+        "frame_id": 276,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.86767578125,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1071,
+            357,
+            1141,
+            537
+        ],
+        "detect_time": 282,
+        "frame_id": 282,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.8603515625,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1071,
+            357,
+            1141,
+            537
+        ],
+        "detect_time": 288,
+        "frame_id": 288,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.86328125,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1071,
+            357,
+            1141,
+            537
+        ],
+        "detect_time": 294,
+        "frame_id": 294,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.87841796875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1071,
+            357,
+            1141,
+            537
+        ],
+        "detect_time": 300,
+        "frame_id": 300,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.85498046875,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1071,
+            357,
+            1141,
+            537
+        ],
+        "detect_time": 306,
+        "frame_id": 306,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    },
+    {
+        "confidence": 0.896484375,
+        "class_id": 14,
+        "class_name": "person",
+        "track_id": 20,
+        "bbox": [
+            1095,
+            326,
+            1152,
+            492
+        ],
+        "detect_time": 312,
+        "frame_id": 312,
+        "cam_id": "linfox_DCBD-192_168_253_9",
+        "video_url": "/hdd1/thinhnv/evidence_raw_video_cut_h265/HM05/linfox_DCBD-192_168_253_9/c5cbef38-37e3-4dc8-8616-3fb68dd2573a_llava_True/1761145685.mp4",
+        "extra_information": {
+            "startTime": "1761145"
+        },
+        "boundingBoxParams": "{}"
+    }
+]

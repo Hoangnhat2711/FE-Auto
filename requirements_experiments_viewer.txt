@@ -1,0 +1,85 @@
+TÓM TẮT YÊU CẦU ỨNG DỤNG WEB XEM KẾT QUẢ EXPERIMENTS
+================================================================
+
+1. TỔNG QUAN VỀ THƯ MỤC EXPERIMENTS
+--------------------------------
+
+Thư mục experiments chứa kết quả của hệ thống giám sát máy tính, bao gồm:
+- Kết quả từ DeepStream (lưu trong thư mục deepstream_reports)
+- Kết quả từ Rule (ví dụ: HM05, HM06, HM07, v.v.)
+
+2. CẤU TRÚC DỮ LIỆU
+-----------------
+
+2.1. DeepStream Reports:
+- Mỗi lần chạy tạo ra 3 loại file: ảnh (PNG), văn bản (TXT), và JSON
+- File ảnh được lưu trong thư mục con "charts"
+- File văn bản và JSON nằm ở thư mục deepstream_reports
+- Tên file ảnh và văn bản có cùng mã định danh để liên kết với nhau
+
+2.2. Rule Results:
+- Mỗi Rule là một thư mục (ví dụ: HM05)
+- Bên trong mỗi Rule có 2 thư mục con: False_Negative và True_Negative
+- Trong mỗi thư mục False/True Negative có nhiều thư mục con cấp thấp hơn
+- Mỗi thư mục con cấp thấp hơn chứa nhiều file, trong đó có ít nhất một file video (.mp4)
+- Cấu trúc: Rule -> False/True Negative -> IP -> UUID -> file video
+
+3. YÊU CẦU ỨNG DỤNG WEB REACT.JS
+--------------------------------
+
+3.1. Giao diện chính:
+- Cho phép người dùng chọn thư mục experiments từ local
+- Cung cấp 2 lựa chọn xem: "Xem kết quả DeepStream" hoặc "Xem kết quả Rule"
+
+3.2. Chức năng xem kết quả DeepStream:
+- Hiển thị các cặp file ảnh và TXT tương ứng
+- Liên kết dựa trên mã định danh giống nhau ở tên file
+- Không cần hiển thị file JSON
+- Giao diện song song: một bên ảnh, một bên nội dung TXT tương ứng
+
+3.3. Chức năng xem kết quả Rule:
+- Dropdown menu để chọn Room (hiện tại chỉ có HM05)
+- Sau khi chọn Room, có 2 lựa chọn: "False Negative" hoặc "True Negative"
+- Liệt kê tất cả các video trong thư mục được chọn và các thư mục con bên trong
+- Không cần hiển thị cấu trúc thư mục chi tiết, chỉ cần danh sách video
+
+3.4. Tính năng nâng cao:
+- Hiển thị thông tin đường dẫn đầy đủ của mỗi video
+- Ghép tên thư mục cha làm tiền tố cho tên file video
+- Ví dụ: linfox_DCBD-192_168_253_9/2a249839-68a6-4296-b8a7-33ee91acbaeb_llava_True/1760753676.mp4
+
+4. QUY TRÌNH XỬ LÝ DỮ LIỆU
+--------------------------
+
+4.1. Với DeepStream:
+- Đọc tất cả file ảnh từ thư mục charts
+- Tìm file TXT tương ứng dựa trên tên file (trước phần mở rộng)
+- Hiển thị cặp ảnh-TXT theo một cặp nhất quán
+
+4.2. Với Rule:
+- Quét tất cả các thư mục Room trong thư mục experiments
+- Với Room được chọn, quét cả False_Negative và True_Negative
+- Tìm tất cả file video (.mp4) trong tất cả các thư mục con
+- Tạo danh sách video với đường dẫn đầy đủ
+
+5. GIAI ĐOẠN TRIỂN KHAI
+-----------------------
+
+Giai đoạn 1:
+- Tạo giao diện cơ bản với React.js
+- Chức năng chọn thư mục local
+
+Giai đoạn 2:
+- Triển khai chức năng xem kết quả DeepStream
+- Triển khai chức năng xem kết quả Rule
+
+Giai đoạn 3:
+- Nâng cao: thêm tiền tố đường dẫn cho file video
+- Tối ưu giao diện người dùng
+
+6. CÔNG NGHỆ SỬ DỤNG
+--------------------
+- Frontend: React.js
+- Xử lý file: Node.js (electron hoặc web API)
+- Quét thư mục: fs module
+- Hiển thị video: HTML5 video player

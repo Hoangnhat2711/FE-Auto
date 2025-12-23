@@ -1,0 +1,8799 @@
+{
+  "linfox_DCBD-192_168_253_10": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          31,
+          1045
+        ],
+        [
+          10,
+          494
+        ],
+        [
+          857,
+          315
+        ],
+        [
+          1147,
+          323
+        ],
+        [
+          1814,
+          1061
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        744,
+        448
+      ],
+      [
+        1125,
+        482
+      ],
+      [
+        1262,
+        816
+      ],
+      [
+        806,
+        781
+      ],
+      [
+        324,
+        702
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        7.02,
+        0.0
+      ],
+      [
+        7.02,
+        14.04
+      ],
+      [
+        3.6,
+        14.04
+      ],
+      [
+        0.0,
+        14.04
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_11": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          55,
+          983
+        ],
+        [
+          101,
+          704
+        ],
+        [
+          478,
+          225
+        ],
+        [
+          963,
+          182
+        ],
+        [
+          1731,
+          801
+        ],
+        [
+          1864,
+          1047
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        513,
+        201
+      ],
+      [
+        928,
+        178
+      ],
+      [
+        1489,
+        606
+      ],
+      [
+        726,
+        682
+      ],
+      [
+        100,
+        715
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        12.804,
+        0.0
+      ],
+      [
+        12.804,
+        27.99
+      ],
+      [
+        5.76,
+        27.99
+      ],
+      [
+        0.0,
+        27.99
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_112": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          2,
+          1062
+        ],
+        [
+          255,
+          470
+        ],
+        [
+          676,
+          463
+        ],
+        [
+          861,
+          258
+        ],
+        [
+          996,
+          250
+        ],
+        [
+          1151,
+          469
+        ],
+        [
+          1913,
+          482
+        ],
+        [
+          1909,
+          1056
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        871,
+        305
+      ],
+      [
+        986,
+        304
+      ],
+      [
+        1132,
+        724
+      ],
+      [
+        914,
+        724
+      ],
+      [
+        696,
+        718
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.15,
+        0.0
+      ],
+      [
+        4.15,
+        27.99
+      ],
+      [
+        2.075,
+        27.99
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_12": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          278,
+          1068
+        ],
+        [
+          876,
+          192
+        ],
+        [
+          1140,
+          185
+        ],
+        [
+          1727,
+          1060
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        976,
+        219
+      ],
+      [
+        1093,
+        227
+      ],
+      [
+        1299,
+        1003
+      ],
+      [
+        723,
+        968
+      ]
+    ],
+    "real_points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        3.625,
+        0.0
+      ],
+      [
+        3.625,
+        25.494
+      ],
+      [
+        0.0,
+        25.494
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_124": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          15,
+          1065
+        ],
+        [
+          4,
+          612
+        ],
+        [
+          401,
+          229
+        ],
+        [
+          611,
+          226
+        ],
+        [
+          860,
+          514
+        ],
+        [
+          1521,
+          485
+        ],
+        [
+          1911,
+          693
+        ],
+        [
+          1908,
+          1055
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        401,
+        297
+      ],
+      [
+        605,
+        291
+      ],
+      [
+        723,
+        513
+      ],
+      [
+        224,
+        541
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        6.225,
+        0.0
+      ],
+      [
+        6.225,
+        22.41
+      ],
+      [
+        0.0,
+        22.41
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_128": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          2,
+          1068
+        ],
+        [
+          705,
+          323
+        ],
+        [
+          970,
+          176
+        ],
+        [
+          1084,
+          176
+        ],
+        [
+          1371,
+          349
+        ],
+        [
+          1918,
+          1072
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        952,
+        270
+      ],
+      [
+        1106,
+        275
+      ],
+      [
+        1341,
+        720
+      ],
+      [
+        1030,
+        714
+      ],
+      [
+        720,
+        697
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.7,
+        0.0
+      ],
+      [
+        3.7,
+        19.62
+      ],
+      [
+        1.85,
+        19.62
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_129": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          3,
+          1067
+        ],
+        [
+          341,
+          529
+        ],
+        [
+          909,
+          182
+        ],
+        [
+          1054,
+          180
+        ],
+        [
+          1716,
+          622
+        ],
+        [
+          1916,
+          1063
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        920,
+        324
+      ],
+      [
+        1064,
+        334
+      ],
+      [
+        1268,
+        967
+      ],
+      [
+        1069,
+        968
+      ],
+      [
+        694,
+        935
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.7,
+        0.0
+      ],
+      [
+        3.7,
+        22.41
+      ],
+      [
+        2.405,
+        22.41
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_131": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          6,
+          1069
+        ],
+        [
+          228,
+          576
+        ],
+        [
+          838,
+          182
+        ],
+        [
+          994,
+          175
+        ],
+        [
+          1701,
+          591
+        ],
+        [
+          1689,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        776,
+        526
+      ],
+      [
+        1063,
+        525
+      ],
+      [
+        1234,
+        965
+      ],
+      [
+        636,
+        994
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.7,
+        0.0
+      ],
+      [
+        3.7,
+        8.46
+      ],
+      [
+        0.0,
+        8.46
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_132": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          3,
+          1069
+        ],
+        [
+          12,
+          513
+        ],
+        [
+          784,
+          479
+        ],
+        [
+          912,
+          221
+        ],
+        [
+          1042,
+          213
+        ],
+        [
+          1213,
+          473
+        ],
+        [
+          1907,
+          485
+        ],
+        [
+          1911,
+          1067
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        906,
+        314
+      ],
+      [
+        1057,
+        312
+      ],
+      [
+        1201,
+        699
+      ],
+      [
+        1002,
+        706
+      ],
+      [
+        804,
+        704
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.11,
+        0.0
+      ],
+      [
+        4.11,
+        19.62
+      ],
+      [
+        2.055,
+        19.62
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_136": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          7,
+          1060
+        ],
+        [
+          535,
+          467
+        ],
+        [
+          809,
+          87
+        ],
+        [
+          974,
+          68
+        ],
+        [
+          1534,
+          1071
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        831,
+        147
+      ],
+      [
+        965,
+        145
+      ],
+      [
+        1083,
+        761
+      ],
+      [
+        856,
+        764
+      ],
+      [
+        630,
+        760
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.739,
+        0.0
+      ],
+      [
+        3.739,
+        24.25
+      ],
+      [
+        1.8695,
+        24.25
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_137": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          407,
+          1070
+        ],
+        [
+          666,
+          619
+        ],
+        [
+          899,
+          307
+        ],
+        [
+          1020,
+          300
+        ],
+        [
+          1322,
+          662
+        ],
+        [
+          1524,
+          1071
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        897,
+        382
+      ],
+      [
+        1037,
+        385
+      ],
+      [
+        1151,
+        717
+      ],
+      [
+        806,
+        719
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.116,
+        0.0
+      ],
+      [
+        4.116,
+        27.95
+      ],
+      [
+        0.0,
+        27.95
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_138": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          550,
+          1072
+        ],
+        [
+          689,
+          526
+        ],
+        [
+          905,
+          176
+        ],
+        [
+          1040,
+          173
+        ],
+        [
+          1260,
+          514
+        ],
+        [
+          1369,
+          1072
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        903,
+        261
+      ],
+      [
+        1040,
+        259
+      ],
+      [
+        1180,
+        669
+      ],
+      [
+        780,
+        677
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.003,
+        0.0
+      ],
+      [
+        4.003,
+        20.2625
+      ],
+      [
+        0.0,
+        20.2625
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_149": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          5,
+          1066
+        ],
+        [
+          6,
+          844
+        ],
+        [
+          813,
+          191
+        ],
+        [
+          988,
+          177
+        ],
+        [
+          1915,
+          865
+        ],
+        [
+          1916,
+          1069
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        829,
+        353
+      ],
+      [
+        992,
+        354
+      ],
+      [
+        1106,
+        698
+      ],
+      [
+        726,
+        698
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.5,
+        0.0
+      ],
+      [
+        3.5,
+        14.04
+      ],
+      [
+        0.0,
+        14.04
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_15": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [[[5, 944], [1017, 215], [1311, 242], [1078, 1078]]],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1055,
+        205
+      ],
+      [
+        1182,
+        214
+      ],
+      [
+        1310,
+        227
+      ],
+      [
+        1266,
+        431
+      ],
+      [
+        1175,
+        764
+      ],
+      [
+        799,
+        699
+      ],
+      [
+        440,
+        623
+      ],
+      [
+        777,
+        383
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        2.4673,
+        0.0
+      ],
+      [
+        4.9364,
+        0.0
+      ],
+      [
+        4.9364,
+        9.792
+      ],
+      [
+        4.9364,
+        17.357
+      ],
+      [
+        2.4673,
+        17.357
+      ],
+      [
+        0.0,
+        17.357
+      ],
+      [
+        0.0,
+        9.792
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_156": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          4,
+          1067
+        ],
+        [
+          1,
+          594
+        ],
+        [
+          686,
+          578
+        ],
+        [
+          847,
+          316
+        ],
+        [
+          970,
+          312
+        ],
+        [
+          1144,
+          571
+        ],
+        [
+          1911,
+          550
+        ],
+        [
+          1915,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        828,
+        450
+      ],
+      [
+        992,
+        446
+      ],
+      [
+        1119,
+        825
+      ],
+      [
+        718,
+        836
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.5,
+        0.0
+      ],
+      [
+        3.5,
+        14.04
+      ],
+      [
+        0.0,
+        14.04
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_158": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          5,
+          1066
+        ],
+        [
+          4,
+          529
+        ],
+        [
+          730,
+          553
+        ],
+        [
+          906,
+          257
+        ],
+        [
+          1029,
+          258
+        ],
+        [
+          1299,
+          550
+        ],
+        [
+          1914,
+          545
+        ],
+        [
+          1916,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        875,
+        409
+      ],
+      [
+        1075,
+        412
+      ],
+      [
+        1249,
+        792
+      ],
+      [
+        754,
+        791
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.3,
+        0.0
+      ],
+      [
+        4.3,
+        14.04
+      ],
+      [
+        0.0,
+        14.04
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_160": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          343,
+          1071
+        ],
+        [
+          552,
+          731
+        ],
+        [
+          886,
+          213
+        ],
+        [
+          1004,
+          211
+        ],
+        [
+          1337,
+          651
+        ],
+        [
+          1460,
+          1069
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        875,
+        325
+      ],
+      [
+        1005,
+        324
+      ],
+      [
+        1165,
+        831
+      ],
+      [
+        713,
+        833
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.9,
+        0.0
+      ],
+      [
+        3.9,
+        21.95
+      ],
+      [
+        0.0,
+        21.95
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_162": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          433,
+          1064
+        ],
+        [
+          904,
+          340
+        ],
+        [
+          1037,
+          340
+        ],
+        [
+          1384,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        893,
+        445
+      ],
+      [
+        1037,
+        448
+      ],
+      [
+        1158,
+        916
+      ],
+      [
+        724,
+        901
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.5,
+        0.0
+      ],
+      [
+        3.5,
+        17.83
+      ],
+      [
+        0.0,
+        17.83
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_166": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          2,
+          1070
+        ],
+        [
+          2,
+          598
+        ],
+        [
+          663,
+          236
+        ],
+        [
+          1103,
+          228
+        ],
+        [
+          1914,
+          761
+        ],
+        [
+          1913,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        563,
+        367
+      ],
+      [
+        758,
+        364
+      ],
+      [
+        1048,
+        359
+      ],
+      [
+        1254,
+        766
+      ],
+      [
+        1353,
+        975
+      ],
+      [
+        1170,
+        1000
+      ],
+      [
+        934,
+        1015
+      ],
+      [
+        772,
+        1013
+      ],
+      [
+        562,
+        997
+      ],
+      [
+        418,
+        977
+      ],
+      [
+        45,
+        868
+      ],
+      [
+        174,
+        712
+      ],
+      [
+        338,
+        555
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        6.026,
+        0.0
+      ],
+      [
+        14.463,
+        0.0
+      ],
+      [
+        14.436,
+        15.45
+      ],
+      [
+        14.463,
+        23.41
+      ],
+      [
+        12.689,
+        23.41
+      ],
+      [
+        10.431,
+        23.41
+      ],
+      [
+        9.048,
+        23.41
+      ],
+      [
+        7.254,
+        23.41
+      ],
+      [
+        6.026,
+        23.41
+      ],
+      [
+        0.0,
+        23.41
+      ],
+      [
+        0.0,
+        20.62
+      ],
+      [
+        0.0,
+        15.04
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2.5,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_167": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          209,
+          1070
+        ],
+        [
+          387,
+          501
+        ],
+        [
+          842,
+          247
+        ],
+        [
+          1041,
+          246
+        ],
+        [
+          1457,
+          485
+        ],
+        [
+          1615,
+          1062
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        869,
+        327
+      ],
+      [
+        994,
+        323
+      ],
+      [
+        1146,
+        817
+      ],
+      [
+        733,
+        826
+      ],
+      [
+        789,
+        609
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.9,
+        0.0
+      ],
+      [
+        3.9,
+        24.72
+      ],
+      [
+        0.0,
+        24.72
+      ],
+      [
+        0.0,
+        20.22
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_17": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          1,
+          1072
+        ],
+        [
+          9,
+          324
+        ],
+        [
+          1229,
+          61
+        ],
+        [
+          1756,
+          165
+        ],
+        [
+          1808,
+          1069
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        335,
+        465
+      ],
+      [
+        673,
+        328
+      ],
+      [
+        917,
+        403
+      ],
+      [
+        545,
+        592
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_2": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          403,
+          1062
+        ],
+        [
+          863,
+          56
+        ],
+        [
+          1110,
+          51
+        ],
+        [
+          1852,
+          1061
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        725,
+        506
+      ],
+      [
+        1157,
+        522
+      ],
+      [
+        1250,
+        1015
+      ],
+      [
+        548,
+        991
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6.5
+      ],
+      [
+        0,
+        6.5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_21": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          30,
+          1060
+        ],
+        [
+          12,
+          795
+        ],
+        [
+          619,
+          233
+        ],
+        [
+          937,
+          200
+        ],
+        [
+          1511,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        632,
+        294
+      ],
+      [
+        912,
+        277
+      ],
+      [
+        1262,
+        827
+      ],
+      [
+        919,
+        869
+      ],
+      [
+        639,
+        881
+      ],
+      [
+        427,
+        881
+      ],
+      [
+        226,
+        878
+      ],
+      [
+        456,
+        524
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        6.987,
+        0.0
+      ],
+      [
+        6.987,
+        24.085
+      ],
+      [
+        4.674,
+        24.085
+      ],
+      [
+        2.788,
+        24.085
+      ],
+      [
+        1.355,
+        24.085
+      ],
+      [
+        0.0,
+        24.085
+      ],
+      [
+        0.0,
+        13.97
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_22": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          115,
+          1068
+        ],
+        [
+          952,
+          145
+        ],
+        [
+          1238,
+          129
+        ],
+        [
+          1300,
+          1067
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        779,
+        445
+      ],
+      [
+        1143,
+        460
+      ],
+      [
+        1096,
+        857
+      ],
+      [
+        548,
+        769
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6.5
+      ],
+      [
+        0,
+        6.5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_25": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          7,
+          808
+        ],
+        [
+          794,
+          153
+        ],
+        [
+          1053,
+          147
+        ],
+        [
+          1623,
+          1049
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        756,
+        269
+      ],
+      [
+        1056,
+        261
+      ],
+      [
+        1144,
+        413
+      ],
+      [
+        1269,
+        634
+      ],
+      [
+        828,
+        643
+      ],
+      [
+        381,
+        640
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5.854,
+        0.0
+      ],
+      [
+        5.854,
+        9.0
+      ],
+      [
+        5.854,
+        22.07
+      ],
+      [
+        2.945,
+        22.07
+      ],
+      [
+        0.0,
+        22.07
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_30": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          3,
+          946
+        ],
+        [
+          869,
+          135
+        ],
+        [
+          1158,
+          135
+        ],
+        [
+          1476,
+          1053
+        ],
+        [
+          73,
+          1054
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        917,
+        193
+      ],
+      [
+        1069,
+        196
+      ],
+      [
+        1182,
+        751
+      ],
+      [
+        539,
+        712
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.116,
+        0.0
+      ],
+      [
+        4.116,
+        22.41
+      ],
+      [
+        0.0,
+        22.41
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_33": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          480,
+          1067
+        ],
+        [
+          1097,
+          104
+        ],
+        [
+          1325,
+          95
+        ],
+        [
+          1833,
+          1063
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        952,
+        479
+      ],
+      [
+        1394,
+        529
+      ],
+      [
+        1465,
+        886
+      ],
+      [
+        792,
+        769
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_35": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          224,
+          1072
+        ],
+        [
+          1086,
+          53
+        ],
+        [
+          1335,
+          69
+        ],
+        [
+          1376,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1138,
+        171
+      ],
+      [
+        1276,
+        180
+      ],
+      [
+        1193,
+        828
+      ],
+      [
+        819,
+        759
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6.5
+      ],
+      [
+        0,
+        6.5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_37": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          287,
+          1070
+        ],
+        [
+          459,
+          835
+        ],
+        [
+          1462,
+          42
+        ],
+        [
+          1592,
+          56
+        ],
+        [
+          1711,
+          246
+        ],
+        [
+          1771,
+          431
+        ],
+        [
+          1917,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1399,
+        188
+      ],
+      [
+        1606,
+        248
+      ],
+      [
+        1632,
+        454
+      ],
+      [
+        1650,
+        657
+      ],
+      [
+        1627,
+        1027
+      ],
+      [
+        1267,
+        901
+      ],
+      [
+        959,
+        771
+      ],
+      [
+        1171,
+        496
+      ],
+      [
+        1281,
+        354
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.0,
+        0.0
+      ],
+      [
+        4.0,
+        8.46
+      ],
+      [
+        4.0,
+        12.25
+      ],
+      [
+        4.0,
+        15.04
+      ],
+      [
+        2.0,
+        15.04
+      ],
+      [
+        0.0,
+        15.04
+      ],
+      [
+        0.0,
+        12.25
+      ],
+      [
+        0.0,
+        8.46
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_39": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          380,
+          1071
+        ],
+        [
+          866,
+          67
+        ],
+        [
+          975,
+          64
+        ],
+        [
+          1760,
+          1072
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        826,
+        270
+      ],
+      [
+        1042,
+        267
+      ],
+      [
+        1106,
+        402
+      ],
+      [
+        1185,
+        580
+      ],
+      [
+        1295,
+        862
+      ],
+      [
+        1011,
+        879
+      ],
+      [
+        691,
+        872
+      ],
+      [
+        752,
+        576
+      ],
+      [
+        793,
+        403
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.5,
+        0.0
+      ],
+      [
+        3.5,
+        5.67
+      ],
+      [
+        3.5,
+        9.46
+      ],
+      [
+        3.5,
+        12.25
+      ],
+      [
+        2.73,
+        12.25
+      ],
+      [
+        0.0,
+        12.25
+      ],
+      [
+        0.0,
+        9.46
+      ],
+      [
+        0.0,
+        5.67
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_48": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          91,
+          593
+        ],
+        [
+          410,
+          340
+        ],
+        [
+          1877,
+          639
+        ],
+        [
+          1831,
+          1059
+        ],
+        [
+          286,
+          1043
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1446,
+        267
+      ],
+      [
+        1619,
+        302
+      ],
+      [
+        1625,
+        511
+      ],
+      [
+        1621,
+        655
+      ],
+      [
+        1602,
+        905
+      ],
+      [
+        1384,
+        839
+      ],
+      [
+        1187,
+        774
+      ],
+      [
+        1295,
+        569
+      ],
+      [
+        1355,
+        452
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.5,
+        0.0
+      ],
+      [
+        3.5,
+        8.46
+      ],
+      [
+        3.5,
+        11.25
+      ],
+      [
+        3.5,
+        16.09
+      ],
+      [
+        1.663,
+        16.09
+      ],
+      [
+        3.026,
+        16.09
+      ],
+      [
+        0.0,
+        11.25
+      ],
+      [
+        0.0,
+        8.46
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_49": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          172,
+          1071
+        ],
+        [
+          24,
+          278
+        ],
+        [
+          774,
+          39
+        ],
+        [
+          1907,
+          306
+        ],
+        [
+          1910,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        135,
+        478
+      ],
+      [
+        1027,
+        119
+      ],
+      [
+        1500,
+        250
+      ],
+      [
+        564,
+        1083
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_52": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          376,
+          1070
+        ],
+        [
+          926,
+          67
+        ],
+        [
+          1177,
+          66
+        ],
+        [
+          1495,
+          1066
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        923,
+        412
+      ],
+      [
+        1189,
+        407
+      ],
+      [
+        1256,
+        748
+      ],
+      [
+        825,
+        728
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        6.5
+      ],
+      [
+        0,
+        6.5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_53": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          779,
+          144
+        ],
+        [
+          1039,
+          131
+        ],
+        [
+          1448,
+          1056
+        ],
+        [
+          87,
+          1050
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        795,
+        125
+      ],
+      [
+        1033,
+        117
+      ],
+      [
+        1101,
+        226
+      ],
+      [
+        1293,
+        550
+      ],
+      [
+        470,
+        573
+      ],
+      [
+        714,
+        235
+      ]
+    ],
+    "real_points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        5.204,
+        0.0
+      ],
+      [
+        5.204,
+        10.945
+      ],
+      [
+        5.204,
+        18.445
+      ],
+      [
+        0.0,
+        18.445
+      ],
+      [
+        0.0,
+        10.945
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_54": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          362,
+          1068
+        ],
+        [
+          1341,
+          193
+        ],
+        [
+          1559,
+          217
+        ],
+        [
+          1564,
+          1063
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        908,
+        417
+      ],
+      [
+        1121,
+        456
+      ],
+      [
+        856,
+        709
+      ],
+      [
+        610,
+        618
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_56": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          1050
+        ],
+        [
+          61,
+          358
+        ],
+        [
+          265,
+          162
+        ],
+        [
+          824,
+          72
+        ],
+        [
+          1780,
+          457
+        ],
+        [
+          1487,
+          1052
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        313,
+        216
+      ],
+      [
+        537,
+        176
+      ],
+      [
+        701,
+        497
+      ],
+      [
+        808,
+        684
+      ],
+      [
+        81,
+        863
+      ],
+      [
+        147,
+        612
+      ],
+      [
+        215,
+        423
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.926,
+        0.0
+      ],
+      [
+        4.926,
+        15.249
+      ],
+      [
+        4.926,
+        19.149
+      ],
+      [
+        0.0,
+        19.149
+      ],
+      [
+        0.0,
+        15.249
+      ],
+      [
+        0.0,
+        12.3415
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_61": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          6,
+          1066
+        ],
+        [
+          2,
+          444
+        ],
+        [
+          827,
+          444
+        ],
+        [
+          832,
+          334
+        ],
+        [
+          970,
+          136
+        ],
+        [
+          1154,
+          130
+        ],
+        [
+          1296,
+          351
+        ],
+        [
+          1289,
+          474
+        ],
+        [
+          1912,
+          525
+        ],
+        [
+          1913,
+          1067
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        994,
+        182
+      ],
+      [
+        1133,
+        187
+      ],
+      [
+        1260,
+        606
+      ],
+      [
+        852,
+        592
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.5,
+        0.0
+      ],
+      [
+        3.5,
+        19.62
+      ],
+      [
+        0.0,
+        19.62
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_62": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          245,
+          1065
+        ],
+        [
+          924,
+          115
+        ],
+        [
+          1049,
+          114
+        ],
+        [
+          1582,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        901,
+        235
+      ],
+      [
+        1064,
+        239
+      ],
+      [
+        1126,
+        449
+      ],
+      [
+        1175,
+        626
+      ],
+      [
+        1247,
+        923
+      ],
+      [
+        640,
+        917
+      ],
+      [
+        746,
+        617
+      ],
+      [
+        819,
+        438
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.5,
+        0.0
+      ],
+      [
+        3.5,
+        8.46
+      ],
+      [
+        3.5,
+        15.04
+      ],
+      [
+        3.5,
+        17.83
+      ],
+      [
+        0.0,
+        17.83
+      ],
+      [
+        0.0,
+        15.04
+      ],
+      [
+        0.0,
+        8.46
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_63": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [[[5, 600], [1435, 168], [1820, 318], [1260, 1074], [14, 1070]]],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1394,
+        202
+      ],
+      [
+        1767,
+        407
+      ],
+      [
+        1575,
+        679
+      ],
+      [
+        1009,
+        297
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        0,
+        7
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 1.8,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_64": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          12,
+          1056
+        ],
+        [
+          13,
+          460
+        ],
+        [
+          1101,
+          20
+        ],
+        [
+          1702,
+          108
+        ],
+        [
+          1764,
+          1069
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1042,
+        233
+      ],
+      [
+        1701,
+        361
+      ],
+      [
+        1700,
+        750
+      ],
+      [
+        500,
+        411
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_65": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          36,
+          1022
+        ],
+        [
+          643,
+          114
+        ],
+        [
+          1123,
+          102
+        ],
+        [
+          1733,
+          1057
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        696,
+        179
+      ],
+      [
+        862,
+        171
+      ],
+      [
+        1087,
+        168
+      ],
+      [
+        1176,
+        294
+      ],
+      [
+        1373,
+        605
+      ],
+      [
+        903,
+        624
+      ],
+      [
+        389,
+        631
+      ],
+      [
+        506,
+        440
+      ],
+      [
+        591,
+        315
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        7.96,
+        0.0
+      ],
+      [
+        10.086,
+        18.3
+      ],
+      [
+        10.086,
+        8.89
+      ],
+      [
+        10.086,
+        18.475
+      ],
+      [
+        5.265,
+        18.475
+      ],
+      [
+        0.0,
+        18.475
+      ],
+      [
+        0.0,
+        13.975
+      ],
+      [
+        0.0,
+        11.032
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_66": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          336,
+          1069
+        ],
+        [
+          1267,
+          33
+        ],
+        [
+          1507,
+          51
+        ],
+        [
+          1791,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1199,
+        388
+      ],
+      [
+        1463,
+        429
+      ],
+      [
+        1474,
+        791
+      ],
+      [
+        1051,
+        686
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        6.5
+      ],
+      [
+        0,
+        6.5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_72": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          51,
+          995
+        ],
+        [
+          700,
+          183
+        ],
+        [
+          1009,
+          170
+        ],
+        [
+          1410,
+          1029
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        810,
+        123
+      ],
+      [
+        980,
+        121
+      ],
+      [
+        1098,
+        323
+      ],
+      [
+        1217,
+        542
+      ],
+      [
+        537,
+        559
+      ],
+      [
+        671,
+        336
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.498,
+        0.0
+      ],
+      [
+        4.498,
+        16.5
+      ],
+      [
+        0.0,
+        22.08
+      ],
+      [
+        0.0,
+        22.08
+      ],
+      [
+        0.0,
+        16.5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_75": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          89,
+          1059
+        ],
+        [
+          23,
+          292
+        ],
+        [
+          278,
+          197
+        ],
+        [
+          1917,
+          773
+        ],
+        [
+          1908,
+          1059
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        88,
+        306
+      ],
+      [
+        318,
+        234
+      ],
+      [
+        594,
+        349
+      ],
+      [
+        1086,
+        557
+      ],
+      [
+        402,
+        988
+      ],
+      [
+        157,
+        510
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5.372,
+        0.0
+      ],
+      [
+        5.372,
+        20.8
+      ],
+      [
+        5.372,
+        28.95
+      ],
+      [
+        0.0,
+        28.95
+      ],
+      [
+        0.0,
+        20.8
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2.5,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_78": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          22,
+          549
+        ],
+        [
+          1879,
+          567
+        ],
+        [
+          1885,
+          1010
+        ],
+        [
+          35,
+          1030
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        863,
+        174
+      ],
+      [
+        1025,
+        177
+      ],
+      [
+        1261,
+        572
+      ],
+      [
+        657,
+        565
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.116,
+        0.0
+      ],
+      [
+        4.116,
+        19.62
+      ],
+      [
+        0.0,
+        19.62
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_79": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          1,
+          1061
+        ],
+        [
+          8,
+          322
+        ],
+        [
+          1081,
+          83
+        ],
+        [
+          1910,
+          392
+        ],
+        [
+          1915,
+          1060
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        480,
+        160
+      ],
+      [
+        697,
+        124
+      ],
+      [
+        887,
+        102
+      ],
+      [
+        1117,
+        167
+      ],
+      [
+        1305,
+        236
+      ],
+      [
+        1501,
+        314
+      ],
+      [
+        1671,
+        394
+      ],
+      [
+        1865,
+        502
+      ],
+      [
+        1757,
+        687
+      ],
+      [
+        1627,
+        874
+      ],
+      [
+        1507,
+        1017
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        8.99,
+        0.0
+      ],
+      [
+        11.444,
+        0.0
+      ],
+      [
+        11.444,
+        9.027
+      ],
+      [
+        11.444,
+        13.752
+      ],
+      [
+        11.444,
+        17.941
+      ],
+      [
+        11.444,
+        20.877
+      ],
+      [
+        11.444,
+        24.853
+      ],
+      [
+        5.016,
+        24.853
+      ],
+      [
+        1.769,
+        24.853
+      ],
+      [
+        0.0,
+        24.853
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_8": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          65,
+          1054
+        ],
+        [
+          9,
+          810
+        ],
+        [
+          871,
+          45
+        ],
+        [
+          1144,
+          54
+        ],
+        [
+          1873,
+          833
+        ],
+        [
+          1869,
+          1061
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        774,
+        348
+      ],
+      [
+        1068,
+        372
+      ],
+      [
+        1176,
+        944
+      ],
+      [
+        908,
+        934
+      ],
+      [
+        528,
+        886
+      ],
+      [
+        648,
+        612
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.9,
+        0.0
+      ],
+      [
+        4.9,
+        12.925
+      ],
+      [
+        3.78,
+        12.925
+      ],
+      [
+        0.0,
+        12.925
+      ],
+      [
+        0.0,
+        8.46
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_80": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          49,
+          1058
+        ],
+        [
+          46,
+          521
+        ],
+        [
+          1060,
+          68
+        ],
+        [
+          1480,
+          95
+        ],
+        [
+          1416,
+          1024
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        951,
+        173
+      ],
+      [
+        1399,
+        250
+      ],
+      [
+        1336,
+        493
+      ],
+      [
+        633,
+        330
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        8.305,
+        0.0
+      ],
+      [
+        8.305,
+        8.46
+      ],
+      [
+        0.0,
+        8.46
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2.3,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_83": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          4,
+          1059
+        ],
+        [
+          8,
+          347
+        ],
+        [
+          928,
+          384
+        ],
+        [
+          1165,
+          47
+        ],
+        [
+          1360,
+          42
+        ],
+        [
+          1914,
+          642
+        ],
+        [
+          1916,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1160,
+        130
+      ],
+      [
+        1410,
+        150
+      ],
+      [
+        1560,
+        330
+      ],
+      [
+        1761,
+        628
+      ],
+      [
+        1002,
+        527
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        8.611,
+        0.0
+      ],
+      [
+        8.611,
+        12.82
+      ],
+      [
+        8.611,
+        24.4
+      ],
+      [
+        0.0,
+        24.4
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_86": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          336,
+          1069
+        ],
+        [
+          637,
+          137
+        ],
+        [
+          809,
+          99
+        ],
+        [
+          1159,
+          504
+        ],
+        [
+          1914,
+          421
+        ],
+        [
+          1917,
+          1062
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        646,
+        205
+      ],
+      [
+        825,
+        190
+      ],
+      [
+        1109,
+        723
+      ],
+      [
+        546,
+        803
+      ],
+      [
+        573,
+        565
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.945,
+        0.0
+      ],
+      [
+        4.945,
+        22.735
+      ],
+      [
+        0.0,
+        22.735
+      ],
+      [
+        0.0,
+        15.99
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_89": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          37,
+          1061
+        ],
+        [
+          36,
+          417
+        ],
+        [
+          970,
+          182
+        ],
+        [
+          1908,
+          370
+        ],
+        [
+          1904,
+          1058
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        142,
+        335
+      ],
+      [
+        1232,
+        113
+      ],
+      [
+        1783,
+        267
+      ],
+      [
+        1673,
+        635
+      ],
+      [
+        344,
+        863
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_9": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          4,
+          1057
+        ],
+        [
+          715,
+          246
+        ],
+        [
+          1167,
+          224
+        ],
+        [
+          1869,
+          1057
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        829,
+        234
+      ],
+      [
+        1053,
+        242
+      ],
+      [
+        1371,
+        657
+      ],
+      [
+        542,
+        647
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        7.086,
+        0.0
+      ],
+      [
+        7.086,
+        29.95
+      ],
+      [
+        0.0,
+        29.95
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_91": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          11,
+          1063
+        ],
+        [
+          6,
+          222
+        ],
+        [
+          536,
+          101
+        ],
+        [
+          1909,
+          339
+        ],
+        [
+          1914,
+          1063
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        307,
+        522
+      ],
+      [
+        572,
+        400
+      ],
+      [
+        856,
+        541
+      ],
+      [
+        533,
+        733
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_93": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          7,
+          1064
+        ],
+        [
+          14,
+          514
+        ],
+        [
+          1237,
+          29
+        ],
+        [
+          1763,
+          130
+        ],
+        [
+          1777,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1377,
+        496
+      ],
+      [
+        1635,
+        579
+      ],
+      [
+        1468,
+        1047
+      ],
+      [
+        1088,
+        850
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_103": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          265,
+          510
+        ],
+        [
+          862,
+          65
+        ],
+        [
+          1057,
+          38
+        ],
+        [
+          1631,
+          573
+        ],
+        [
+          157,
+          662
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        794,
+        212
+      ],
+      [
+        1091,
+        197
+      ],
+      [
+        1202,
+        405
+      ],
+      [
+        1367,
+        752
+      ],
+      [
+        1054,
+        773
+      ],
+      [
+        546,
+        771
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5.5,
+        0
+      ],
+      [
+        5.5,
+        10
+      ],
+      [
+        12.313,
+        0.0
+      ],
+      [
+        7.646,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_118": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          8,
+          1065
+        ],
+        [
+          32,
+          295
+        ],
+        [
+          450,
+          127
+        ],
+        [
+          1914,
+          580
+        ],
+        [
+          1915,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        128,
+        748
+      ],
+      [
+        697,
+        438
+      ],
+      [
+        1113,
+        629
+      ],
+      [
+        476,
+        1071
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_209": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      3840,
+      2160
+    ],
+    "cam_zones": [
+      [
+        [
+          4,
+          1073
+        ],
+        [
+          4,
+          615
+        ],
+        [
+          1627,
+          543
+        ],
+        [
+          1911,
+          849
+        ],
+        [
+          1914,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        714,
+        868
+      ],
+      [
+        2271,
+        814
+      ],
+      [
+        2964,
+        1508
+      ],
+      [
+        556,
+        1607
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        2.5,
+        0
+      ],
+      [
+        2.5,
+        3.5
+      ],
+      [
+        0,
+        3.5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_24": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          17,
+          1053
+        ],
+        [
+          30,
+          125
+        ],
+        [
+          446,
+          62
+        ],
+        [
+          1910,
+          584
+        ],
+        [
+          1913,
+          1064
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        122,
+        329
+      ],
+      [
+        562,
+        216
+      ],
+      [
+        1203,
+        597
+      ],
+      [
+        328,
+        981
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        0,
+        12
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_248": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          4,
+          972
+        ],
+        [
+          833,
+          247
+        ],
+        [
+          1120,
+          44
+        ],
+        [
+          1223,
+          71
+        ],
+        [
+          1105,
+          1071
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        912,
+        276
+      ],
+      [
+        1138,
+        361
+      ],
+      [
+        1069,
+        623
+      ],
+      [
+        962,
+        1006
+      ],
+      [
+        437,
+        770
+      ],
+      [
+        712,
+        477
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        8.46
+      ],
+      [
+        3.65,
+        14.04
+      ],
+      [
+        0.0,
+        14.04
+      ],
+      [
+        0.0,
+        8.46
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_249": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          183,
+          1058
+        ],
+        [
+          971,
+          185
+        ],
+        [
+          1172,
+          194
+        ],
+        [
+          1426,
+          1071
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        990,
+        311
+      ],
+      [
+        1145,
+        327
+      ],
+      [
+        1152,
+        440
+      ],
+      [
+        1167,
+        688
+      ],
+      [
+        834,
+        652
+      ],
+      [
+        942,
+        418
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        8.46
+      ],
+      [
+        3.65,
+        16.83
+      ],
+      [
+        0.0,
+        16.83
+      ],
+      [
+        0.0,
+        8.46
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_25": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          15,
+          1058
+        ],
+        [
+          18,
+          85
+        ],
+        [
+          395,
+          72
+        ],
+        [
+          1903,
+          816
+        ],
+        [
+          1911,
+          1062
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        119,
+        286
+      ],
+      [
+        408,
+        253
+      ],
+      [
+        572,
+        414
+      ],
+      [
+        970,
+        785
+      ],
+      [
+        259,
+        970
+      ],
+      [
+        185,
+        715
+      ],
+      [
+        143,
+        502
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_26": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          12,
+          1064
+        ],
+        [
+          14,
+          230
+        ],
+        [
+          527,
+          160
+        ],
+        [
+          1902,
+          800
+        ],
+        [
+          1910,
+          1061
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        174,
+        327
+      ],
+      [
+        456,
+        285
+      ],
+      [
+        787,
+        533
+      ],
+      [
+        1116,
+        785
+      ],
+      [
+        375,
+        1036
+      ],
+      [
+        290,
+        819
+      ],
+      [
+        232,
+        621
+      ],
+      [
+        189,
+        428
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_28": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          7,
+          1057
+        ],
+        [
+          120,
+          437
+        ],
+        [
+          1545,
+          346
+        ],
+        [
+          1914,
+          514
+        ],
+        [
+          1911,
+          1067
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        337,
+        502
+      ],
+      [
+        1148,
+        414
+      ],
+      [
+        1405,
+        534
+      ],
+      [
+        318,
+        710
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.6,
+        0
+      ],
+      [
+        3.6,
+        5
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_31": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          469,
+          1072
+        ],
+        [
+          230,
+          816
+        ],
+        [
+          1446,
+          167
+        ],
+        [
+          1818,
+          228
+        ],
+        [
+          1570,
+          1066
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1347,
+        256
+      ],
+      [
+        1623,
+        306
+      ],
+      [
+        1751,
+        337
+      ],
+      [
+        1160,
+        1079
+      ],
+      [
+        508,
+        727
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        8.6,
+        0.0
+      ],
+      [
+        12.59,
+        0.0
+      ],
+      [
+        12.59,
+        10.9
+      ],
+      [
+        0.0,
+        10.9
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_33": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          40,
+          1056
+        ],
+        [
+          10,
+          743
+        ],
+        [
+          1052,
+          146
+        ],
+        [
+          1498,
+          164
+        ],
+        [
+          1506,
+          1062
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1138,
+        181
+      ],
+      [
+        1364,
+        192
+      ],
+      [
+        1037,
+        860
+      ],
+      [
+        373,
+        678
+      ],
+      [
+        543,
+        553
+      ],
+      [
+        750,
+        418
+      ],
+      [
+        1006,
+        258
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        13.52,
+        0.0
+      ],
+      [
+        13.52,
+        18.95
+      ],
+      [
+        0.0,
+        18.95
+      ],
+      [
+        0.0,
+        16.95
+      ],
+      [
+        0.0,
+        13.33
+      ],
+      [
+        0.0,
+        7.65
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_34": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          2,
+          805
+        ],
+        [
+          1399,
+          228
+        ],
+        [
+          1850,
+          270
+        ],
+        [
+          1900,
+          1069
+        ],
+        [
+          8,
+          1069
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1358,
+        367
+      ],
+      [
+        1805,
+        434
+      ],
+      [
+        1721,
+        879
+      ],
+      [
+        1335,
+        791
+      ],
+      [
+        862,
+        668
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        15.67,
+        0.0
+      ],
+      [
+        15.67,
+        9.45
+      ],
+      [
+        8.62,
+        9.45
+      ],
+      [
+        0.0,
+        9.45
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_40": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          80,
+          1067
+        ],
+        [
+          29,
+          162
+        ],
+        [
+          1166,
+          124
+        ],
+        [
+          1917,
+          270
+        ],
+        [
+          1914,
+          1066
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        797,
+        311
+      ],
+      [
+        1138,
+        297
+      ],
+      [
+        1531,
+        463
+      ],
+      [
+        1039,
+        490
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6.4
+      ],
+      [
+        0,
+        6.4
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_41": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          5,
+          584
+        ],
+        [
+          820,
+          33
+        ],
+        [
+          1150,
+          51
+        ],
+        [
+          1714,
+          1072
+        ],
+        [
+          5,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        689,
+        337
+      ],
+      [
+        1169,
+        354
+      ],
+      [
+        1338,
+        1044
+      ],
+      [
+        193,
+        994
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        22.41
+      ],
+      [
+        0.0,
+        22.41
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_42": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          631,
+          1034
+        ],
+        [
+          527,
+          202
+        ],
+        [
+          900,
+          155
+        ],
+        [
+          1639,
+          1013
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        540,
+        273
+      ],
+      [
+        1261,
+        206
+      ],
+      [
+        1834,
+        531
+      ],
+      [
+        1275,
+        613
+      ],
+      [
+        577,
+        704
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        7.83,
+        0.0
+      ],
+      [
+        7.83,
+        8.54
+      ],
+      [
+        4.34,
+        8.54
+      ],
+      [
+        0.0,
+        8.54
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_43": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          18,
+          1065
+        ],
+        [
+          1,
+          226
+        ],
+        [
+          367,
+          119
+        ],
+        [
+          1906,
+          625
+        ],
+        [
+          1913,
+          1064
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        90,
+        210
+      ],
+      [
+        353,
+        169
+      ],
+      [
+        1456,
+        560
+      ],
+      [
+        761,
+        757
+      ],
+      [
+        346,
+        412
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5.53,
+        0.0
+      ],
+      [
+        5.53,
+        32.9
+      ],
+      [
+        0.0,
+        32.9
+      ],
+      [
+        0.0,
+        24.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_46": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          16,
+          471
+        ],
+        [
+          1316,
+          89
+        ],
+        [
+          1860,
+          170
+        ],
+        [
+          1590,
+          1040
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1295,
+        136
+      ],
+      [
+        1634,
+        168
+      ],
+      [
+        767,
+        743
+      ],
+      [
+        184,
+        459
+      ],
+      [
+        666,
+        316
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        0.2,
+        12
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack"
+    ]
+  },
+  "linfox_DCBN-192_168_10_47": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          35,
+          674
+        ],
+        [
+          1241,
+          298
+        ],
+        [
+          1841,
+          307
+        ],
+        [
+          1685,
+          1061
+        ],
+        [
+          408,
+          1051
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1416,
+        306
+      ],
+      [
+        1865,
+        298
+      ],
+      [
+        1809,
+        614
+      ],
+      [
+        1732,
+        961
+      ],
+      [
+        360,
+        820
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        1.7,
+        0
+      ],
+      [
+        1.7,
+        3.2
+      ],
+      [
+        0,
+        3.2
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack"
+    ]
+  },
+  "linfox_DCBN-192_168_10_49": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          12,
+          1060
+        ],
+        [
+          8,
+          823
+        ],
+        [
+          1237,
+          316
+        ],
+        [
+          1865,
+          366
+        ],
+        [
+          1752,
+          1066
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        1232,
+        297
+      ],
+      [
+        1833,
+        323
+      ],
+      [
+        1783,
+        532
+      ],
+      [
+        1650,
+        1038
+      ],
+      [
+        259,
+        782
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_51": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          13,
+          1063
+        ],
+        [
+          18,
+          718
+        ],
+        [
+          588,
+          481
+        ],
+        [
+          534,
+          178
+        ],
+        [
+          957,
+          128
+        ],
+        [
+          1904,
+          398
+        ],
+        [
+          1905,
+          1061
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        775,
+        752
+      ],
+      [
+        1433,
+        514
+      ],
+      [
+        1885,
+        668
+      ],
+      [
+        1171,
+        1051
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_52": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          31,
+          1070
+        ],
+        [
+          0,
+          767
+        ],
+        [
+          771,
+          309
+        ],
+        [
+          1222,
+          310
+        ],
+        [
+          1791,
+          1059
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        777,
+        435
+      ],
+      [
+        1093,
+        445
+      ],
+      [
+        1355,
+        983
+      ],
+      [
+        395,
+        955
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.76,
+        0.0
+      ],
+      [
+        4.76,
+        45.73
+      ],
+      [
+        0.0,
+        45.73
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_60": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          401,
+          1069
+        ],
+        [
+          570,
+          580
+        ],
+        [
+          799,
+          234
+        ],
+        [
+          978,
+          215
+        ],
+        [
+          1239,
+          576
+        ],
+        [
+          1382,
+          1073
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        770,
+        459
+      ],
+      [
+        1031,
+        457
+      ],
+      [
+        1144,
+        749
+      ],
+      [
+        1212,
+        955
+      ],
+      [
+        601,
+        962
+      ],
+      [
+        667,
+        753
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        25.2
+      ],
+      [
+        0.0,
+        33.57
+      ],
+      [
+        0.0,
+        33.57
+      ],
+      [
+        0.0,
+        25.2
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_61": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          543,
+          1067
+        ],
+        [
+          676,
+          670
+        ],
+        [
+          930,
+          260
+        ],
+        [
+          1094,
+          254
+        ],
+        [
+          1340,
+          674
+        ],
+        [
+          1454,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        894,
+        514
+      ],
+      [
+        1154,
+        513
+      ],
+      [
+        1222,
+        724
+      ],
+      [
+        1312,
+        987
+      ],
+      [
+        732,
+        990
+      ],
+      [
+        823,
+        723
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        19.62
+      ],
+      [
+        0.0,
+        30.78
+      ],
+      [
+        0.0,
+        30.78
+      ],
+      [
+        0.0,
+        19.62
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_62": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          4,
+          1068
+        ],
+        [
+          2,
+          822
+        ],
+        [
+          728,
+          182
+        ],
+        [
+          974,
+          172
+        ],
+        [
+          1389,
+          797
+        ],
+        [
+          1413,
+          1072
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        704,
+        338
+      ],
+      [
+        1024,
+        332
+      ],
+      [
+        1254,
+        843
+      ],
+      [
+        386,
+        858
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.9,
+        0.0
+      ],
+      [
+        3.9,
+        40.549
+      ],
+      [
+        0.0,
+        40.549
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_63": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          7,
+          810
+        ],
+        [
+          808,
+          90
+        ],
+        [
+          1133,
+          86
+        ],
+        [
+          1865,
+          985
+        ],
+        [
+          1873,
+          1065
+        ],
+        [
+          9,
+          1065
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        789,
+        259
+      ],
+      [
+        1117,
+        270
+      ],
+      [
+        1210,
+        526
+      ],
+      [
+        1353,
+        914
+      ],
+      [
+        449,
+        891
+      ]
+    ],
+    "real_points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        4.269,
+        0.0
+      ],
+      [
+        4.269,
+        19.62
+      ],
+      [
+        4.269,
+        30.78
+      ],
+      [
+        0.0,
+        30.78
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_64": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          6,
+          1062
+        ],
+        [
+          7,
+          812
+        ],
+        [
+          869,
+          85
+        ],
+        [
+          1196,
+          85
+        ],
+        [
+          1873,
+          1064
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        927,
+        236
+      ],
+      [
+        1235,
+        250
+      ],
+      [
+        1426,
+        902
+      ],
+      [
+        585,
+        855
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        30.78
+      ],
+      [
+        0.0,
+        30.78
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_65": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          13,
+          1068
+        ],
+        [
+          832,
+          50
+        ],
+        [
+          1247,
+          57
+        ],
+        [
+          1914,
+          726
+        ],
+        [
+          1908,
+          1063
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        877,
+        194
+      ],
+      [
+        1211,
+        201
+      ],
+      [
+        1601,
+        1037
+      ],
+      [
+        523,
+        1008
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        33.57
+      ],
+      [
+        0.0,
+        33.57
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_66": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          90,
+          1062
+        ],
+        [
+          889,
+          344
+        ],
+        [
+          1270,
+          325
+        ],
+        [
+          1915,
+          1055
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        867,
+        522
+      ],
+      [
+        1107,
+        505
+      ],
+      [
+        1321,
+        970
+      ],
+      [
+        673,
+        1018
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        39.15
+      ],
+      [
+        0.0,
+        39.15
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_67": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          274,
+          1072
+        ],
+        [
+          887,
+          393
+        ],
+        [
+          1122,
+          377
+        ],
+        [
+          1808,
+          1072
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        884,
+        612
+      ],
+      [
+        1187,
+        598
+      ],
+      [
+        1384,
+        1012
+      ],
+      [
+        714,
+        1039
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        27.99
+      ],
+      [
+        0.0,
+        27.99
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_68": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          0,
+          1069
+        ],
+        [
+          3,
+          1023
+        ],
+        [
+          674,
+          115
+        ],
+        [
+          880,
+          69
+        ],
+        [
+          1918,
+          918
+        ],
+        [
+          1915,
+          1069
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        717,
+        350
+      ],
+      [
+        1033,
+        291
+      ],
+      [
+        1078,
+        362
+      ],
+      [
+        1391,
+        878
+      ],
+      [
+        522,
+        1030
+      ],
+      [
+        692,
+        431
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        4.199,
+        0.0
+      ],
+      [
+        4.199,
+        8.46
+      ],
+      [
+        4.199,
+        30.78
+      ],
+      [
+        0.0,
+        30.78
+      ],
+      [
+        0.0,
+        8.46
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_69": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          6,
+          1058
+        ],
+        [
+          835,
+          307
+        ],
+        [
+          1059,
+          305
+        ],
+        [
+          1593,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        814,
+        561
+      ],
+      [
+        1113,
+        517
+      ],
+      [
+        1303,
+        892
+      ],
+      [
+        681,
+        980
+      ],
+      [
+        747,
+        767
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        25.2
+      ],
+      [
+        0.0,
+        25.2
+      ],
+      [
+        0.0,
+        16.83
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_70": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          69,
+          1066
+        ],
+        [
+          804,
+          342
+        ],
+        [
+          1195,
+          318
+        ],
+        [
+          1908,
+          1059
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        841,
+        516
+      ],
+      [
+        1141,
+        516
+      ],
+      [
+        1356,
+        1021
+      ],
+      [
+        632,
+        1019
+      ],
+      [
+        670,
+        911
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        27.99
+      ],
+      [
+        0.0,
+        27.99
+      ],
+      [
+        0.0,
+        25.2
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_72": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [],
+    "violent_count": 1,
+    "image_points": [
+      [
+        204,
+        417
+      ],
+      [
+        737,
+        422
+      ],
+      [
+        1415,
+        966
+      ],
+      [
+        191,
+        1004
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.9,
+        0.0
+      ],
+      [
+        3.9,
+        20.35
+      ],
+      [
+        0.0,
+        20.35
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_73": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          5,
+          1069
+        ],
+        [
+          940,
+          199
+        ],
+        [
+          1118,
+          190
+        ],
+        [
+          1858,
+          1069
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        860,
+        485
+      ],
+      [
+        1188,
+        493
+      ],
+      [
+        1368,
+        979
+      ],
+      [
+        630,
+        955
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        25.2
+      ],
+      [
+        0.0,
+        25.2
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_74": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          2,
+          1070
+        ],
+        [
+          4,
+          648
+        ],
+        [
+          747,
+          123
+        ],
+        [
+          1020,
+          150
+        ],
+        [
+          1566,
+          1073
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        709,
+        319
+      ],
+      [
+        1021,
+        369
+      ],
+      [
+        1157,
+        1035
+      ],
+      [
+        302,
+        897
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        30.78
+      ],
+      [
+        0.0,
+        30.78
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_75": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          19,
+          1069
+        ],
+        [
+          5,
+          864
+        ],
+        [
+          686,
+          167
+        ],
+        [
+          1149,
+          144
+        ],
+        [
+          1863,
+          1061
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        738,
+        254
+      ],
+      [
+        1027,
+        260
+      ],
+      [
+        1212,
+        809
+      ],
+      [
+        448,
+        790
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        33.57
+      ],
+      [
+        0.0,
+        33.57
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_76": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          19,
+          1069
+        ],
+        [
+          5,
+          864
+        ],
+        [
+          686,
+          167
+        ],
+        [
+          1149,
+          144
+        ],
+        [
+          1863,
+          1061
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        705,
+        402
+      ],
+      [
+        1077,
+        389
+      ],
+      [
+        1350,
+        974
+      ],
+      [
+        448,
+        1012
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        25.2
+      ],
+      [
+        0.0,
+        25.2
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_77": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          3,
+          1072
+        ],
+        [
+          3,
+          988
+        ],
+        [
+          786,
+          167
+        ],
+        [
+          1083,
+          151
+        ],
+        [
+          1915,
+          950
+        ],
+        [
+          1916,
+          1069
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        661,
+        331
+      ],
+      [
+        952,
+        315
+      ],
+      [
+        1337,
+        1011
+      ],
+      [
+        352,
+        1073
+      ],
+      [
+        521,
+        662
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        41.94
+      ],
+      [
+        0.0,
+        41.94
+      ],
+      [
+        0.0,
+        30.78
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_78": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          1,
+          1068
+        ],
+        [
+          2,
+          765
+        ],
+        [
+          827,
+          87
+        ],
+        [
+          1210,
+          78
+        ],
+        [
+          1886,
+          1069
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        804,
+        367
+      ],
+      [
+        1204,
+        384
+      ],
+      [
+        1373,
+        957
+      ],
+      [
+        475,
+        912
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        22.41
+      ],
+      [
+        0.0,
+        22.41
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_79": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          1,
+          1069
+        ],
+        [
+          1,
+          942
+        ],
+        [
+          808,
+          183
+        ],
+        [
+          1087,
+          177
+        ],
+        [
+          1916,
+          1009
+        ],
+        [
+          1918,
+          1070
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        750,
+        481
+      ],
+      [
+        1144,
+        479
+      ],
+      [
+        1378,
+        1039
+      ],
+      [
+        496,
+        1044
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        22.41
+      ],
+      [
+        0.0,
+        22.41
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_8": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          350,
+          1069
+        ],
+        [
+          453,
+          622
+        ],
+        [
+          956,
+          164
+        ],
+        [
+          1111,
+          154
+        ],
+        [
+          1438,
+          606
+        ],
+        [
+          1567,
+          1071
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        926,
+        313
+      ],
+      [
+        1135,
+        306
+      ],
+      [
+        1348,
+        929
+      ],
+      [
+        606,
+        949
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        25.2
+      ],
+      [
+        0.0,
+        25.2
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_80": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          21,
+          1067
+        ],
+        [
+          12,
+          797
+        ],
+        [
+          661,
+          243
+        ],
+        [
+          1054,
+          217
+        ],
+        [
+          1904,
+          824
+        ],
+        [
+          1914,
+          1064
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        827,
+        370
+      ],
+      [
+        1189,
+        377
+      ],
+      [
+        1488,
+        1025
+      ],
+      [
+        484,
+        1012
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        30.78
+      ],
+      [
+        0.0,
+        30.78
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2.3,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_81": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          20,
+          1057
+        ],
+        [
+          33,
+          192
+        ],
+        [
+          556,
+          65
+        ],
+        [
+          1916,
+          607
+        ],
+        [
+          1904,
+          1062
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        228,
+        483
+      ],
+      [
+        736,
+        352
+      ],
+      [
+        1173,
+        646
+      ],
+      [
+        410,
+        945
+      ],
+      [
+        304,
+        707
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBN-192_168_10_82": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          12,
+          1061
+        ],
+        [
+          7,
+          809
+        ],
+        [
+          841,
+          50
+        ],
+        [
+          1142,
+          51
+        ],
+        [
+          1874,
+          835
+        ],
+        [
+          1869,
+          1060
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        879,
+        647
+      ],
+      [
+        1133,
+        647
+      ],
+      [
+        1230,
+        877
+      ],
+      [
+        770,
+        873
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.65,
+        0.0
+      ],
+      [
+        3.65,
+        27.99
+      ],
+      [
+        0.0,
+        27.99
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_126": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          5,
+          1070
+        ],
+        [
+          7,
+          422
+        ],
+        [
+          727,
+          304
+        ],
+        [
+          868,
+          136
+        ],
+        [
+          970,
+          128
+        ],
+        [
+          1147,
+          283
+        ],
+        [
+          1911,
+          335
+        ],
+        [
+          1915,
+          1068
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        849,
+        313
+      ],
+      [
+        1007,
+        306
+      ],
+      [
+        1131,
+        649
+      ],
+      [
+        772,
+        667
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.9,
+        0.0
+      ],
+      [
+        3.9,
+        16.83
+      ],
+      [
+        0.0,
+        16.83
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  },
+  "linfox_DCBD-192_168_253_130": {
+    "max_miss": 10,
+    "miss_time": 2,
+    "max_standing_time": 20,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          5,
+          1068
+        ],
+        [
+          3,
+          425
+        ],
+        [
+          779,
+          380
+        ],
+        [
+          935,
+          227
+        ],
+        [
+          1050,
+          226
+        ],
+        [
+          1180,
+          380
+        ],
+        [
+          1910,
+          443
+        ],
+        [
+          1912,
+          1068
+        ]
+      ]
+    ],
+    "violent_count": 1,
+    "image_points": [
+      [
+        924,
+        372
+      ],
+      [
+        1056,
+        371
+      ],
+      [
+        1145,
+        752
+      ],
+      [
+        796,
+        745
+      ]
+    ],
+    "real_points": [
+      [
+        0,
+        0
+      ],
+      [
+        3.7,
+        0.0
+      ],
+      [
+        3.7,
+        19.62
+      ],
+      [
+        0.0,
+        19.62
+      ]
+    ],
+    "min_distance": 3.5,
+    "min_distance_MHE_vs_MHE": 2,
+    "min_distance_MHE_vs_person": 2.5,
+    "target_class": [
+      "forklift",
+      "hand_pallet_jack",
+      "electric_pallet_jack",
+      "reach_truck"
+    ]
+  }
+}

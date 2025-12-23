@@ -1,0 +1,412 @@
+================================================================================
+CẤU TRÚC CÂY THƯ MỤC
+Thư mục gốc: /Users/tranhoangnhat/Downloads/Automation_test_tool_v1/experiments
+Thời gian tạo: 2025-12-23 07:02:45
+================================================================================
+
+└── Test_Fullflow_v2.5.3.0
+    ├── HM05
+    │   ├── False_Negative
+    │   │   ├── linfox_DCBD-192_168_253_10
+    │   │   │   ├── 72f41529-33af-4e75-9cdb-3112329f67f5_llava_True
+    │   │   │   │   ├── 1760413047.mp4 (2.4 MB)
+    │   │   │   │   ├── 1760413047_Test_Fullflow_v2.5.3.0.json (2.4 MB)
+    │   │   │   │   └── 1760413047_detections.json (2.4 MB)
+    │   │   │   └── eeb371d7-146b-43a5-8a5e-abb491e2965f_llava_True
+    │   │   │       ├── 1760573133.mp4 (22.5 MB)
+    │   │   │       ├── 1760573133_Test_Fullflow_v2.5.3.0.json (23.8 MB)
+    │   │   │       └── 1760573133_detections.json (23.8 MB)
+    │   │   └── linfox_DCBD-192_168_253_9
+    │   │       ├── 0044d85d-9065-4dbe-a1ac-5ff36f64425a_llava_True
+    │   │       │   ├── 1760915270.mp4 (5.2 MB)
+    │   │       │   ├── 1760915270_Test_Fullflow_v2.5.3.0.json (819.0 KB)
+    │   │       │   ├── 1760915270_check.json (818.5 KB)
+    │   │       │   ├── 1760915270_detections.json (819.8 KB)
+    │   │       │   └── 1760915270_test_full.json (818.5 KB)
+    │   │       ├── 2a249839-68a6-4296-b8a7-33ee91acbaeb_llava_True
+    │   │       │   ├── 1760753676.mp4 (4.9 MB)
+    │   │       │   ├── 1760753676_Test_Fullflow_v2.5.3.0.json (719.7 KB)
+    │   │       │   ├── 1760753676_check.json (719.0 KB)
+    │   │       │   ├── 1760753676_detections.json (717.9 KB)
+    │   │       │   └── 1760753676_test_full.json (719.0 KB)
+    │   │       ├── 365c165f-f6cb-46e8-9748-de009b0f1423_llava_True
+    │   │       │   ├── 1760857986.mp4 (5.5 MB)
+    │   │       │   ├── 1760857986_Test_Fullflow_v2.5.3.0.json (1.1 MB)
+    │   │       │   ├── 1760857986_check.json (1.1 MB)
+    │   │       │   ├── 1760857986_detections.json (1.1 MB)
+    │   │       │   └── 1760857986_test_full.json (1.1 MB)
+    │   │       ├── 4d6aef9f-2d97-42da-8dfe-98b42ce43f0c_llava_True
+    │   │       │   ├── 1760151480.mp4 (4.6 MB)
+    │   │       │   ├── 1760151480_Test_Fullflow_v2.5.3.0.json (778.6 KB)
+    │   │       │   ├── 1760151480_check.json (777.3 KB)
+    │   │       │   ├── 1760151480_detections.json (775.9 KB)
+    │   │       │   └── 1760151480_test_full.json (777.3 KB)
+    │   │       ├── 65d9e574-b07e-4a4e-8aec-ba6663bf8d0c_llava_True
+    │   │       │   ├── 1760872146.mp4 (5.2 MB)
+    │   │       │   ├── 1760872146_Test_Fullflow_v2.5.3.0.json (758.9 KB)
+    │   │       │   ├── 1760872146_check.json (759.4 KB)
+    │   │       │   ├── 1760872146_detections.json (758.2 KB)
+    │   │       │   └── 1760872146_test_full.json (759.4 KB)
+    │   │       └── b721d085-dee9-4a86-abb1-6868efecb1d7_llava_True
+    │   │           ├── 1761117654.mp4 (5.3 MB)
+    │   │           ├── 1761117654_Test_Fullflow_v2.5.3.0.json (927.0 KB)
+    │   │           ├── 1761117654_check.json (926.9 KB)
+    │   │           ├── 1761117654_detections.json (924.2 KB)
+    │   │           └── 1761117654_test_full.json (926.9 KB)
+    │   ├── Input_LFVN_Event_T10_Event_processed.png (1.3 MB)
+    │   ├── Input_LFVN_Event_T10_Event_processed.xlsx (907.4 KB)
+    │   ├── Output_LFVN_Event_T10_Event_processed.png (691.9 KB)
+    │   ├── Output_LFVN_Event_T10_Event_processed.xlsx (9.7 KB)
+    │   ├── True_Negative
+    │   │   ├── linfox_DCBD-192_168_253_10
+    │   │   │   ├── 4d2dda0f-d010-4d28-82a7-8ef050eb0065_llava_True
+    │   │   │   │   ├── 1760052925.mp4 (2.3 MB)
+    │   │   │   │   ├── 1760052925_Test_Fullflow_v2.5.3.0.json (1.8 MB)
+    │   │   │   │   └── 1760052925_detections.json (1.8 MB)
+    │   │   │   └── 8b8f9008-c6b5-4a4e-b67b-dd82f82672b1_llava_True
+    │   │   │       ├── 1760137732.mp4 (2.8 MB)
+    │   │   │       ├── 1760137732_Test_Fullflow_v2.5.3.0.json (1.3 MB)
+    │   │   │       └── 1760137732_detections.json (1.3 MB)
+    │   │   └── linfox_DCBD-192_168_253_9
+    │   │       ├── 8b3046d9-5dd6-44a5-95e9-3f1e1c0d5f24_llava_True
+    │   │       │   ├── 1761374710.mp4 (5.2 MB)
+    │   │       │   ├── 1761374710_Test_Fullflow_v2.5.3.0.json (781.6 KB)
+    │   │       │   ├── 1761374710_check.json (781.5 KB)
+    │   │       │   ├── 1761374710_detections.json (783.5 KB)
+    │   │       │   └── 1761374710_test_full.json (781.5 KB)
+    │   │       └── a64c306c-9f02-4fea-a42f-7cf3e7c192af_llava_True
+    │   │           ├── 1760314414.mp4 (4.9 MB)
+    │   │           ├── 1760314414_Test_Fullflow_v2.5.3.0.json (543.3 KB)
+    │   │           ├── 1760314414_check.json (542.9 KB)
+    │   │           ├── 1760314414_detections.json (543.9 KB)
+    │   │           └── 1760314414_test_full.json (542.9 KB)
+    │   ├── comparison_dashboard.png (891.9 KB)
+    │   └── src_input
+    │       ├── HM05.json (56.4 KB)
+    │       └── cloud_app
+    │           ├── cmd
+    │           │   ├── CNT03
+    │           │   │   └── main.py (5.5 KB)
+    │           │   ├── HM01
+    │           │   │   └── main.py (6.0 KB)
+    │           │   ├── HM02
+    │           │   │   └── main.py (6.0 KB)
+    │           │   ├── HM03
+    │           │   │   └── main.py (6.0 KB)
+    │           │   ├── HM05
+    │           │   │   └── main.py (6.1 KB)
+    │           │   ├── HM07
+    │           │   │   └── main.py (6.0 KB)
+    │           │   ├── HM09
+    │           │   │   └── main.py (6.6 KB)
+    │           │   ├── HM10
+    │           │   │   └── main.py (5.4 KB)
+    │           │   ├── HM11
+    │           │   │   └── main.py (6.6 KB)
+    │           │   ├── HM12
+    │           │   │   └── main.py (6.6 KB)
+    │           │   ├── HM23
+    │           │   │   └── main.py (6.5 KB)
+    │           │   ├── HM24
+    │           │   │   └── main.py (6.6 KB)
+    │           │   ├── MHE01
+    │           │   │   └── main.py (6.5 KB)
+    │           │   ├── MHE03
+    │           │   │   └── main.py (6.4 KB)
+    │           │   ├── MHE04
+    │           │   │   ├── changelogs.md (67 B)
+    │           │   │   └── main.py (6.1 KB)
+    │           │   ├── MHE07
+    │           │   │   └── main.py (6.4 KB)
+    │           │   ├── MHE09
+    │           │   │   └── main.py (6.4 KB)
+    │           │   ├── MHE10
+    │           │   │   └── main.py (6.5 KB)
+    │           │   ├── OTH02
+    │           │   │   └── main.py (6.4 KB)
+    │           │   ├── PAR01
+    │           │   │   └── main.py (6.3 KB)
+    │           │   ├── PAR02
+    │           │   │   ├── changelogs.md (101 B)
+    │           │   │   └── main.py (6.3 KB)
+    │           │   ├── PAR03
+    │           │   │   └── main.py (5.8 KB)
+    │           │   ├── PAR08
+    │           │   │   └── main.py (6.3 KB)
+    │           │   ├── PL02
+    │           │   │   └── main.py (6.4 KB)
+    │           │   ├── PL03
+    │           │   │   └── main.py (6.4 KB)
+    │           │   ├── PPE01
+    │           │   │   └── main.py (6.4 KB)
+    │           │   ├── PPE02
+    │           │   │   └── main.py (6.5 KB)
+    │           │   ├── PPE03
+    │           │   │   └── main.py (5.1 KB)
+    │           │   ├── PPE04
+    │           │   │   └── main.py (6.6 KB)
+    │           │   ├── PPE05
+    │           │   │   └── main.py (6.4 KB)
+    │           │   ├── PRD01
+    │           │   │   └── main.py (5.4 KB)
+    │           │   ├── PRD03
+    │           │   │   └── main.py (4.8 KB)
+    │           │   ├── TCOUNT
+    │           │   │   └── main.py (5.5 KB)
+    │           │   ├── VEH01
+    │           │   │   └── main.py (6.2 KB)
+    │           │   ├── VEH02
+    │           │   │   └── main.py (5.7 KB)
+    │           │   ├── VEH03
+    │           │   │   └── main.py (6.3 KB)
+    │           │   ├── VEH04
+    │           │   │   └── main.py (6.6 KB)
+    │           │   └── evidence
+    │           │       ├── __init__.py (0 B)
+    │           │       ├── helpers.py (4.3 KB)
+    │           │       ├── main.py (26.8 KB)
+    │           │       └── verify.py (3.2 KB)
+    │           ├── common
+    │           │   ├── config.py (5.0 KB)
+    │           │   ├── enum.py (910 B)
+    │           │   ├── event_collector.py (1.6 KB)
+    │           │   ├── log_intercept.py (839 B)
+    │           │   ├── logs_track.py (1.6 KB)
+    │           │   ├── message_parser.py (1.9 KB)
+    │           │   └── uts_warehouse.py (2.1 KB)
+    │           ├── gateway
+    │           │   ├── __init__.py (0 B)
+    │           │   └── contract
+    │           │       ├── __init__.py (0 B)
+    │           │       ├── kafka.py (237 B)
+    │           │       ├── minio.py (6.0 KB)
+    │           │       └── pgdb.py (586 B)
+    │           └── internal
+    │               ├── controller
+    │               │   ├── base
+    │               │   │   ├── __init__.py (163 B)
+    │               │   │   ├── camera.py (10.3 KB)
+    │               │   │   ├── detection.py (5.8 KB)
+    │               │   │   ├── event.py (1.8 KB)
+    │               │   │   └── track.py (4.9 KB)
+    │               │   ├── cnt03
+    │               │   │   ├── camera.py (4.9 KB)
+    │               │   │   ├── detection.py (3.6 KB)
+    │               │   │   └── track.py (1.4 KB)
+    │               │   ├── hm01
+    │               │   │   ├── camera.py (2.5 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   ├── track.py (1.0 KB)
+    │               │   │   └── uts_hm01.py (1.9 KB)
+    │               │   ├── hm02
+    │               │   │   ├── camera.py (2.9 KB)
+    │               │   │   ├── detection.py (669 B)
+    │               │   │   ├── track.py (1.0 KB)
+    │               │   │   └── uts_hm02.py (2.4 KB)
+    │               │   ├── hm03
+    │               │   │   ├── camera.py (2.4 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   ├── track.py (1.0 KB)
+    │               │   │   └── uts_hm03.py (1.4 KB)
+    │               │   ├── hm05
+    │               │   │   ├── __init__.py (110 B)
+    │               │   │   ├── camera.py (8.6 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   └── track.py (1.6 KB)
+    │               │   ├── hm07
+    │               │   │   ├── __init__.py (23 B)
+    │               │   │   ├── camera.py (4.2 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   └── track.py (1.0 KB)
+    │               │   ├── hm09
+    │               │   │   ├── __init__.py (23 B)
+    │               │   │   ├── camera.py (5.8 KB)
+    │               │   │   ├── detection.py (4.0 KB)
+    │               │   │   └── track.py (1.0 KB)
+    │               │   ├── hm10
+    │               │   │   ├── __init__.py (23 B)
+    │               │   │   ├── camera.py (10.5 KB)
+    │               │   │   ├── detection.py (4.0 KB)
+    │               │   │   └── track.py (1.0 KB)
+    │               │   ├── hm11
+    │               │   │   ├── __init__.py (109 B)
+    │               │   │   ├── camera.py (17.5 KB)
+    │               │   │   ├── detection.py (4.0 KB)
+    │               │   │   └── track.py (1.0 KB)
+    │               │   ├── hm12
+    │               │   │   ├── __init__.py (112 B)
+    │               │   │   ├── camera.py (7.8 KB)
+    │               │   │   ├── detection.py (4.0 KB)
+    │               │   │   ├── models
+    │               │   │   │   ├── bluelight_engine.py (4.9 KB)
+    │               │   │   │   └── svm_onoff_hog_hsv.joblib (942.8 KB)
+    │               │   │   └── track.py (1.0 KB)
+    │               │   ├── hm23
+    │               │   │   ├── __init__.py (109 B)
+    │               │   │   ├── camera.py (14.9 KB)
+    │               │   │   ├── detection.py (4.0 KB)
+    │               │   │   └── track.py (1.0 KB)
+    │               │   ├── hm24
+    │               │   │   ├── __init__.py (109 B)
+    │               │   │   ├── camera.py (15.5 KB)
+    │               │   │   ├── detection.py (4.0 KB)
+    │               │   │   └── track.py (1.0 KB)
+    │               │   ├── mhe01
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (7.7 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   └── track.py (1.1 KB)
+    │               │   ├── mhe03
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (6.9 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   └── track.py (1.3 KB)
+    │               │   ├── mhe04
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (13.2 KB)
+    │               │   │   ├── detection.py (633 B)
+    │               │   │   └── track.py (1.0 KB)
+    │               │   ├── mhe07
+    │               │   │   ├── __init__.py (0 B)
+    │               │   │   ├── camera.py (2.6 KB)
+    │               │   │   ├── detection.py (561 B)
+    │               │   │   ├── track.py (1.1 KB)
+    │               │   │   └── utils
+    │               │   │       └── uts_geometry.py (582 B)
+    │               │   ├── mhe09
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (7.1 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   └── track.py (1.1 KB)
+    │               │   ├── mhe10
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (18.8 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   └── track.py (1.2 KB)
+    │               │   ├── oth02
+    │               │   │   ├── __init__.py (110 B)
+    │               │   │   ├── camera.py (7.7 KB)
+    │               │   │   ├── detection.py (620 B)
+    │               │   │   └── track.py (2.8 KB)
+    │               │   ├── par01
+    │               │   │   ├── __init__.py (0 B)
+    │               │   │   ├── camera.py (4.5 KB)
+    │               │   │   ├── detection.py (5.3 KB)
+    │               │   │   └── track.py (1.9 KB)
+    │               │   ├── par02
+    │               │   │   ├── __init__.py (139 B)
+    │               │   │   ├── camera.py (4.0 KB)
+    │               │   │   ├── detection.py (5.3 KB)
+    │               │   │   └── track.py (1.9 KB)
+    │               │   ├── par03
+    │               │   │   ├── camera.py (5.7 KB)
+    │               │   │   ├── detection.py (630 B)
+    │               │   │   ├── track.py (1.3 KB)
+    │               │   │   └── utils.py (3.1 KB)
+    │               │   ├── par08
+    │               │   │   ├── __init__.py (139 B)
+    │               │   │   ├── camera.py (3.8 KB)
+    │               │   │   ├── detection.py (5.3 KB)
+    │               │   │   └── track.py (1.2 KB)
+    │               │   ├── pl02
+    │               │   │   ├── __init__.py (0 B)
+    │               │   │   ├── camera.py (4.1 KB)
+    │               │   │   ├── detection.py (678 B)
+    │               │   │   └── track.py (1.2 KB)
+    │               │   ├── pl03
+    │               │   │   ├── __init__.py (0 B)
+    │               │   │   ├── camera.py (7.6 KB)
+    │               │   │   ├── detection.py (757 B)
+    │               │   │   └── track.py (1.2 KB)
+    │               │   ├── ppe01
+    │               │   │   ├── __init__.py (139 B)
+    │               │   │   ├── camera.py (3.3 KB)
+    │               │   │   ├── detection.py (5.0 KB)
+    │               │   │   └── track.py (1.7 KB)
+    │               │   ├── ppe02
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (2.2 KB)
+    │               │   │   ├── detection.py (5.1 KB)
+    │               │   │   └── track.py (1.6 KB)
+    │               │   ├── ppe03
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (3.0 KB)
+    │               │   │   ├── detection.py (5.0 KB)
+    │               │   │   └── track.py (1.7 KB)
+    │               │   ├── ppe04
+    │               │   │   ├── __init__.py (139 B)
+    │               │   │   ├── camera.py (8.8 KB)
+    │               │   │   ├── detection.py (5.7 KB)
+    │               │   │   └── track.py (2.9 KB)
+    │               │   ├── ppe05
+    │               │   │   ├── __init__.py (139 B)
+    │               │   │   ├── camera.py (3.2 KB)
+    │               │   │   ├── detection.py (5.1 KB)
+    │               │   │   └── track.py (1.7 KB)
+    │               │   ├── prd01
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (3.6 KB)
+    │               │   │   ├── detection.py (531 B)
+    │               │   │   └── track.py (1.8 KB)
+    │               │   ├── prd03
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (5.5 KB)
+    │               │   │   ├── detection.py (532 B)
+    │               │   │   └── track.py (1.1 KB)
+    │               │   ├── tcount
+    │               │   │   ├── __init__.py (25 B)
+    │               │   │   ├── camera.py (1.3 KB)
+    │               │   │   ├── detection.py (1.6 KB)
+    │               │   │   └── track.py (1.1 KB)
+    │               │   ├── veh01
+    │               │   │   ├── __init__.py (0 B)
+    │               │   │   ├── camera.py (4.1 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   └── track.py (1.2 KB)
+    │               │   ├── veh02
+    │               │   │   ├── __init__.py (0 B)
+    │               │   │   ├── camera.py (4.1 KB)
+    │               │   │   ├── detection.py (562 B)
+    │               │   │   └── track.py (1.2 KB)
+    │               │   ├── veh03
+    │               │   │   ├── __init__.py (24 B)
+    │               │   │   ├── camera.py (3.1 KB)
+    │               │   │   ├── detection.py (532 B)
+    │               │   │   └── track.py (1.1 KB)
+    │               │   └── veh04
+    │               │       ├── __init__.py (24 B)
+    │               │       ├── camera.py (5.8 KB)
+    │               │       ├── detection.py (4.0 KB)
+    │               │       └── track.py (1.0 KB)
+    │               ├── model
+    │               │   └── __init__.py (399 B)
+    │               ├── pkg
+    │               │   ├── __init__.py (23 B)
+    │               │   ├── box.py (10.0 KB)
+    │               │   ├── geometry.py (2.0 KB)
+    │               │   ├── point.py (400 B)
+    │               │   ├── position.py (1.1 KB)
+    │               │   └── utils_geometry.py (1.6 KB)
+    │               └── repository
+    │                   ├── __init__.py (30 B)
+    │                   └── feature.py (221 B)
+    └── deepstream_reports
+        ├── charts
+        │   ├── test1_dashboard_20251215_165333.png (311.5 KB)
+        │   └── test1_dashboard_20251216_031858.png (311.5 KB)
+        ├── classes_average_20251215_165333.txt (2.1 KB)
+        ├── classes_average_20251216_031858.txt (2.1 KB)
+        ├── classes_average_20251216_084455.txt (2.1 KB)
+        ├── classes_average_20251218_094510.txt (2.1 KB)
+        ├── classes_average_20251218_101312.txt (2.1 KB)
+        ├── detailed_results_20251215_165333.csv (4.9 KB)
+        ├── detailed_results_20251216_031858.csv (4.9 KB)
+        ├── detailed_results_20251216_084455.csv (4.9 KB)
+        ├── detailed_results_20251218_094510.csv (4.9 KB)
+        ├── detailed_results_20251218_101312.csv (4.9 KB)
+        ├── frame_analysis_report.txt (185 B)
+        ├── map_summary_20251215_165333.json (13.7 KB)
+        ├── map_summary_20251216_031858.json (13.7 KB)
+        ├── map_summary_20251216_084455.json (13.7 KB)
+        ├── map_summary_20251218_094510.json (13.7 KB)
+        └── map_summary_20251218_101312.json (13.7 KB)

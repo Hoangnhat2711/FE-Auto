@@ -1,0 +1,219 @@
+===== PER VIDEO REPORT MISSING =====
+- e37d8cda-5e63-445f-ac3f-eb69319ed85d_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 59
+  missing_frames : 32
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186]
+
+- a405a725-38e6-45bf-9e2f-5ecf3696ff06_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 75
+  missing_frames : 16
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90]
+
+- 31f9a5e8-a23b-47e6-b42e-55e33cbe4921_llava_True
+  num_frames     : 497
+  expected_frames: 83
+  actual_frames  : 56
+  missing_frames : 27
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156]
+
+- 321c844c-ca4d-4196-b982-0c6fee100e4b_llava_True
+  num_frames     : 503
+  expected_frames: 84
+  actual_frames  : 51
+  missing_frames : 33
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192]
+
+- 9d634018-2f13-46e6-8408-253bc0e85591_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 64
+  missing_frames : 27
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156]
+
+- 57bdd45d-3608-4964-b302-f1f71350d131_llava_True
+  num_frames     : 467
+  expected_frames: 78
+  actual_frames  : 30
+  missing_frames : 48
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282]
+
+- 2a249839-68a6-4296-b8a7-33ee91acbaeb_llava_True
+  num_frames     : 539
+  expected_frames: 90
+  actual_frames  : 62
+  missing_frames : 28
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162]
+
+- d062d674-a99b-48cf-92e7-131ee57c2bd7_llava_True
+  num_frames     : 498
+  expected_frames: 83
+  actual_frames  : 64
+  missing_frames : 19
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108]
+
+- 3754b39f-0f6a-4682-ad7b-8ca578cfc288_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 56
+  missing_frames : 35
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204]
+
+- eca2bcb1-c37b-4fc6-98c5-e1d8fbc0dbf6_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 56
+  missing_frames : 35
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204]
+
+- bbbb2e7d-1dca-495c-9398-b784737c7e10_llava_True
+  num_frames     : 467
+  expected_frames: 78
+  actual_frames  : 61
+  missing_frames : 17
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96]
+
+- 39f92675-87c9-4bf7-8453-fe51a5f6f9f4_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 41
+  missing_frames : 50
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282, 288, 294]
+
+- 65d9e574-b07e-4a4e-8aec-ba6663bf8d0c_llava_True
+  num_frames     : 515
+  expected_frames: 86
+  actual_frames  : 53
+  missing_frames : 33
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192]
+
+- 0f032e8c-74e5-4a97-a0ac-59e4c40a3dc5_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 66
+  missing_frames : 25
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144]
+
+- ffb660a5-2d46-4eed-a134-89413e55fd1e_llava_True
+  num_frames     : 413
+  expected_frames: 69
+  actual_frames  : 44
+  missing_frames : 25
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144]
+
+- c3938d56-d848-4938-96fd-5ff00a3ad327_llava_True
+  num_frames     : 413
+  expected_frames: 69
+  actual_frames  : 34
+  missing_frames : 35
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204]
+
+- 269bc922-8856-4184-8a4b-99456654836c_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 43
+  missing_frames : 48
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282]
+
+- 6243e8b1-65c2-4edf-a39f-74f2a47daddf_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 40
+  missing_frames : 51
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282, 288, 294, 300]
+
+- eaa704df-7743-4764-a57f-a0ddbaad87f9_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 63
+  missing_frames : 28
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162]
+
+- 634908c8-9915-485d-9578-2fd1441514a9_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 40
+  missing_frames : 51
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282, 288, 294, 300]
+
+- d65020f3-a15b-4ae2-beea-c3adc8319a6e_llava_True
+  num_frames     : 503
+  expected_frames: 84
+  actual_frames  : 22
+  missing_frames : 62
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282, 288, 294, 300, 306, 312, 318, 324, 330, 336, 342, 348, 354, 360, 366]
+
+- 3d45c26a-cdb0-47b2-8c42-c6376b40aa88_llava_True
+  num_frames     : 515
+  expected_frames: 86
+  actual_frames  : 69
+  missing_frames : 17
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96]
+
+- 663072c3-df13-411a-8c1b-748de45504d8_llava_True
+  num_frames     : 509
+  expected_frames: 85
+  actual_frames  : 34
+  missing_frames : 51
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282, 288, 294, 300]
+
+- c7fed0cf-0e20-45ce-b668-c5a34ac6e216_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 74
+  missing_frames : 17
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96]
+
+- 30f2396d-908c-46c6-83b7-4724a95fc4d5_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 74
+  missing_frames : 17
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96]
+
+- 1ee725f9-0da4-476a-92ce-abe6b5ebcc84_llava_True
+  num_frames     : 378
+  expected_frames: 63
+  actual_frames  : 15
+  missing_frames : 48
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282]
+
+- 9c759645-7f0e-4bee-8972-91222bb6f705_llava_True
+  num_frames     : 473
+  expected_frames: 79
+  actual_frames  : 29
+  missing_frames : 50
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282, 288, 294]
+
+- 2479029e-0754-45d6-b32a-8dabb07ed3a4_llava_True
+  num_frames     : 473
+  expected_frames: 79
+  actual_frames  : 54
+  missing_frames : 25
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144]
+
+- cf58c88f-8fff-45d8-baa8-2014c9958bb5_llava_True
+  num_frames     : 437
+  expected_frames: 73
+  actual_frames  : 49
+  missing_frames : 24
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138]
+
+- 0f6b0179-2482-4617-9878-527a73ff33d6_llava_True
+  num_frames     : 545
+  expected_frames: 91
+  actual_frames  : 27
+  missing_frames : 64
+  missing_sample : [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114, 120, 126, 132, 138, 144, 150, 156, 162, 168, 174, 180, 186, 192, 198, 204, 210, 216, 222, 228, 234, 240, 246, 252, 258, 264, 270, 276, 282, 288, 294, 300, 306, 312, 318, 324, 330, 336, 342, 348, 354, 360, 366, 372, 378]
+
+
+===== GLOBAL SUMMARY =====
+Total videos        : 131
+Total num_frames    : 74872
+Total expected      : 12500
+Total actual        : 11462
+Total missing       : 1038
+Missing ratio (%)   : 8.30%

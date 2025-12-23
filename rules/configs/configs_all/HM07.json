@@ -1,0 +1,737 @@
+{
+  "linfox_DCBD-192_168_253_10": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_112": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_124": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_128": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_129": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_131": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_132": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_136": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_137": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_138": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_149": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_15": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_156": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_158": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_160": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_162": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_166": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_167": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_21": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_25": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_30": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_37": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_39": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_48": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_49": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_53": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_56": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_61": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_62": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_63": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_65": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_72": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_75": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_78": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_79": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_8": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_80": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_91": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBN-192_168_10_11": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBN-192_168_10_14": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBN-192_168_10_16": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBN-192_168_10_17": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBN-192_168_10_20": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBN-192_168_10_23": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBN-192_168_10_250": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBN-192_168_10_55": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBN-192_168_10_72": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_126": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  },
+  "linfox_DCBD-192_168_253_130": {
+    "max_miss": 50,
+    "median_conf_threshold": 0.75,
+    "mean_conf_threshold": 0.65,
+    "limit_time": 130,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "target_class": [
+      "person"
+    ],
+    "cam_zones": [],
+    "violent_count": 10
+  }
+}

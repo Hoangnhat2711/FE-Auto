@@ -1,0 +1,2418 @@
+{
+  "linfox_DCBD-192_168_253_10": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          729,
+          423
+        ],
+        [
+          1116,
+          437
+        ],
+        [
+          1293,
+          1014
+        ],
+        [
+          462,
+          1064
+        ],
+        [
+          301,
+          1051
+        ],
+        [
+          112,
+          1046
+        ],
+        [
+          34,
+          930
+        ],
+        [
+          239,
+          759
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_11": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          484,
+          242
+        ],
+        [
+          1035,
+          216
+        ],
+        [
+          1299,
+          463
+        ],
+        [
+          1453,
+          606
+        ],
+        [
+          337,
+          709
+        ],
+        [
+          237,
+          709
+        ],
+        [
+          116,
+          710
+        ],
+        [
+          177,
+          549
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_112": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          900,
+          255
+        ],
+        [
+          705,
+          721
+        ],
+        [
+          11,
+          703
+        ],
+        [
+          13,
+          1067
+        ],
+        [
+          1905,
+          1065
+        ],
+        [
+          1871,
+          767
+        ],
+        [
+          1114,
+          736
+        ],
+        [
+          954,
+          252
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_12": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_128": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          1005,
+          182
+        ],
+        [
+          735,
+          710
+        ],
+        [
+          18,
+          628
+        ],
+        [
+          19,
+          1060
+        ],
+        [
+          1886,
+          1066
+        ],
+        [
+          1875,
+          735
+        ],
+        [
+          1303,
+          700
+        ],
+        [
+          1040,
+          177
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_129": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          973,
+          213
+        ],
+        [
+          613,
+          1048
+        ],
+        [
+          1303,
+          1051
+        ],
+        [
+          1014,
+          215
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_131": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          890,
+          212
+        ],
+        [
+          615,
+          1058
+        ],
+        [
+          1300,
+          1055
+        ],
+        [
+          943,
+          212
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_132": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          951,
+          182
+        ],
+        [
+          809,
+          711
+        ],
+        [
+          20,
+          676
+        ],
+        [
+          14,
+          1055
+        ],
+        [
+          1900,
+          1063
+        ],
+        [
+          1878,
+          676
+        ],
+        [
+          1178,
+          711
+        ],
+        [
+          994,
+          183
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_136": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          879,
+          41
+        ],
+        [
+          621,
+          712
+        ],
+        [
+          275,
+          725
+        ],
+        [
+          474,
+          1067
+        ],
+        [
+          1131,
+          1057
+        ],
+        [
+          928,
+          47
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_137": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          940,
+          267
+        ],
+        [
+          746,
+          982
+        ],
+        [
+          1235,
+          981
+        ],
+        [
+          986,
+          277
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_138": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          944,
+          148
+        ],
+        [
+          763,
+          800
+        ],
+        [
+          43,
+          708
+        ],
+        [
+          33,
+          1050
+        ],
+        [
+          1893,
+          1051
+        ],
+        [
+          1889,
+          706
+        ],
+        [
+          1173,
+          773
+        ],
+        [
+          998,
+          155
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_149": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          870,
+          246
+        ],
+        [
+          650,
+          1050
+        ],
+        [
+          1176,
+          1056
+        ],
+        [
+          938,
+          248
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_15": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_156": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          881,
+          303
+        ],
+        [
+          704,
+          888
+        ],
+        [
+          51,
+          846
+        ],
+        [
+          26,
+          1060
+        ],
+        [
+          1876,
+          1050
+        ],
+        [
+          1863,
+          818
+        ],
+        [
+          1116,
+          845
+        ],
+        [
+          929,
+          305
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_158": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          933,
+          270
+        ],
+        [
+          754,
+          797
+        ],
+        [
+          10,
+          771
+        ],
+        [
+          9,
+          1071
+        ],
+        [
+          1895,
+          1042
+        ],
+        [
+          1864,
+          551
+        ],
+        [
+          1623,
+          611
+        ],
+        [
+          1671,
+          788
+        ],
+        [
+          1238,
+          803
+        ],
+        [
+          988,
+          270
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_160": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          923,
+          205
+        ],
+        [
+          714,
+          945
+        ],
+        [
+          1166,
+          945
+        ],
+        [
+          963,
+          211
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_162": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          955,
+          306
+        ],
+        [
+          674,
+          1068
+        ],
+        [
+          1203,
+          1066
+        ],
+        [
+          985,
+          308
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_166": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          731,
+          221
+        ],
+        [
+          16,
+          891
+        ],
+        [
+          15,
+          1063
+        ],
+        [
+          1390,
+          1077
+        ],
+        [
+          1078,
+          357
+        ],
+        [
+          766,
+          368
+        ],
+        [
+          759,
+          225
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_17": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_2": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_21": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          599,
+          348
+        ],
+        [
+          884,
+          328
+        ],
+        [
+          1201,
+          1065
+        ],
+        [
+          469,
+          1071
+        ],
+        [
+          325,
+          1068
+        ],
+        [
+          148,
+          1073
+        ],
+        [
+          196,
+          957
+        ],
+        [
+          249,
+          855
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_22": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_25": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_30": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          354,
+          1072
+        ],
+        [
+          913,
+          215
+        ],
+        [
+          1058,
+          221
+        ],
+        [
+          1221,
+          1076
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_33": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_35": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_37": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_39": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_48": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          1517,
+          101
+        ],
+        [
+          1581,
+          116
+        ],
+        [
+          1591,
+          176
+        ],
+        [
+          1611,
+          300
+        ],
+        [
+          1586,
+          889
+        ],
+        [
+          1410,
+          836
+        ],
+        [
+          1219,
+          765
+        ],
+        [
+          1472,
+          178
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_49": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_52": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_53": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_54": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_56": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_62": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_63": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_64": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_65": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_66": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_72": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          1426,
+          638
+        ],
+        [
+          1526,
+          638
+        ],
+        [
+          1904,
+          625
+        ],
+        [
+          1912,
+          1063
+        ],
+        [
+          1622,
+          1070
+        ],
+        [
+          1464,
+          1060
+        ],
+        [
+          1348,
+          808
+        ],
+        [
+          1310,
+          710
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_75": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          332,
+          364
+        ],
+        [
+          1644,
+          1049
+        ],
+        [
+          1790,
+          877
+        ],
+        [
+          1527,
+          743
+        ],
+        [
+          1652,
+          383
+        ],
+        [
+          1484,
+          312
+        ],
+        [
+          454,
+          290
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_78": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_79": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_8": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          832,
+          249
+        ],
+        [
+          1032,
+          264
+        ],
+        [
+          1131,
+          775
+        ],
+        [
+          1164,
+          1055
+        ],
+        [
+          640,
+          1072
+        ],
+        [
+          489,
+          1033
+        ],
+        [
+          548,
+          885
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_80": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_83": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_86": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_9": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          837,
+          227
+        ],
+        [
+          937,
+          227
+        ],
+        [
+          1010,
+          208
+        ],
+        [
+          1058,
+          296
+        ],
+        [
+          1160,
+          450
+        ],
+        [
+          1494,
+          1066
+        ],
+        [
+          350,
+          1018
+        ],
+        [
+          777,
+          287
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_93": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBN-192_168_10_14": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          725,
+          67
+        ],
+        [
+          865,
+          72
+        ],
+        [
+          1175,
+          1069
+        ],
+        [
+          594,
+          1078
+        ],
+        [
+          511,
+          1083
+        ],
+        [
+          411,
+          1083
+        ],
+        [
+          275,
+          1073
+        ],
+        [
+          351,
+          923
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBN-192_168_10_24": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          295,
+          456
+        ],
+        [
+          857,
+          282
+        ],
+        [
+          1839,
+          839
+        ],
+        [
+          1766,
+          1080
+        ],
+        [
+          479,
+          1072
+        ],
+        [
+          295,
+          676
+        ],
+        [
+          235,
+          616
+        ],
+        [
+          235,
+          516
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBN-192_168_10_25": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBN-192_168_10_26": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBN-192_168_10_47": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBN-192_168_10_49": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBN-192_168_10_62": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          300,
+          1051
+        ],
+        [
+          815,
+          200
+        ],
+        [
+          942,
+          200
+        ],
+        [
+          1308,
+          1051
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBN-192_168_10_72": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBN-192_168_10_81": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          9,
+          629
+        ],
+        [
+          1076,
+          141
+        ],
+        [
+          1418,
+          159
+        ],
+        [
+          1236,
+          1070
+        ],
+        [
+          288,
+          1037
+        ]
+      ]
+    ],
+    "max_standing_time": 3700,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_126": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          886,
+          174
+        ],
+        [
+          767,
+          674
+        ],
+        [
+          94,
+          687
+        ],
+        [
+          17,
+          1060
+        ],
+        [
+          1892,
+          1055
+        ],
+        [
+          1862,
+          619
+        ],
+        [
+          1111,
+          670
+        ],
+        [
+          952,
+          168
+        ]
+      ]
+    ],
+    "max_standing_time": 3600,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  },
+  "linfox_DCBD-192_168_253_130": {
+    "max_miss": 300,
+    "cam_resolution": [
+      1920,
+      1080
+    ],
+    "cam_zones": [
+      [
+        [
+          966,
+          272
+        ],
+        [
+          794,
+          743
+        ],
+        [
+          1,
+          680
+        ],
+        [
+          5,
+          1063
+        ],
+        [
+          1911,
+          1077
+        ],
+        [
+          1905,
+          752
+        ],
+        [
+          1139,
+          766
+        ],
+        [
+          1019,
+          273
+        ]
+      ]
+    ],
+    "max_standing_time": 3600,
+    "violent_count": 3600,
+    "target_class": [
+      "pallet",
+      "product_package"
+    ]
+  }
+}
