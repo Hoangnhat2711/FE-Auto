@@ -1,0 +1,137 @@
+.deepstream-view {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.back-btn {
+  padding: 8px 16px;
+  background-color: #757575;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.back-btn:hover {
+  background-color: #616161;
+}
+
+.deepstream-view h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.deepstream-content {
+  display: flex;
+  gap: 20px;
+  min-height: 400px;
+}
+
+.reports-list {
+  flex: 0 0 280px;
+  border-right: 1px solid #eee;
+  padding-right: 20px;
+}
+
+.reports-list h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.reports-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.report-item {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: #fff;
+}
+
+.report-item:hover {
+  background-color: #f5f5f5;
+  border-color: #2196F3;
+}
+
+.report-item.active {
+  background-color: #e3f2fd;
+  border-color: #2196F3;
+}
+
+.report-item-timestamp {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.report-item-files {
+  display: flex;
+  gap: 5px;
+}
+
+.file-badge {
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.file-badge.txt {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.file-badge.img {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.report-detail {
+  flex: 1;
+}
+
+.report-detail h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.report-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.report-image-section h4,
+.report-txt-section h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.report-image {
+  max-width: 100%;
+  border-radius: 4px;
+  border: 1px solid #eee;
+}
+
+.report-txt-content {
+  background-color: #f5f5f5;
+  padding: 15px;
+  border-radius: 4px;
+  max-height: 400px;
+  overflow-y: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  white-space: pre-wrap;
+  margin: 0;
+}

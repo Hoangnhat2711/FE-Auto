@@ -1,0 +1,26 @@
+Sẽ có thêm 1 trang trang này sẽ có dialog để điều chỉnh những cái sau 
+# Generall
+PROJECT_NAME: "Test_Fullflow_v2.5.3.0"
+OUTPUT_DIR: ./experiments/
+REPO_PATH: /ssd1/thinhnv/LFVN/git_repo/eme-ai
+VIDEO_DIR: /hdd1/thinhnv/evidence_raw_video_cut_h265/
+RULE_NAME: MHE01 # Sổ ra các rule đã có hoặc là tất cả
+
+# Deepstreams
+RE_DETECT: True
+KAFKA_TOPIC_NOTI: "inference-output"
+KAFKA_TOPIC_DVR: "inference-input"
+KAFKA_BROKER: "kafka:9092"
+
+CAL_MAP: True
+VIDEO_WITH_BBOX_LABEL: /hdd1/thinhnv/DS_test_mAP/
+
+# Rules
+RULES_CONFIG_DIR: /ssd1/thinhnv/Automation_test_tool_v1/rules/configs/configs_all
+EVENT_LABEL_FILE: /ssd1/thinhnv/Automation_test_tool_v1/rules/LFVN_Event_T10_Event_processed.xlsx
+MAX_WORKERS: 24
+ENABLE_VISUALIZATION: False
+CAMERA_CODE: all  # Sổ ra các camera đã có hoặc là tất cả
+Sau khi điều chỉnh bấm cập nhập thì file yalm trên máy sẽ cập nhập /Users/tranhoangnhat/Downloads/Automation_test_tool_v1/configs_all.yaml
+
+Và sau khi điều chỉnh xong thì bấm 1 nút run sẽ gọi đến Backend để chạy file fig cứng sau /Users/tranhoangnhat/Downloads/Automation_test_tool_v1/main.py với lệnh python3 ./main.py --config configs_all.yaml
